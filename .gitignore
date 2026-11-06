@@ -1,6 +1,13 @@
 skills/
 node_modules/
 
+# محیط کاری ایجنت — ورودی‌ها، خروجی‌ها و اسکریپت‌ها مستند نیستند
+upload/
+download/
+scripts/
+.env
+.env.*
+
 
 ---
 
