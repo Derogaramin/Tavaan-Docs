@@ -1,0 +1,31 @@
+# 17. خوانای ماشین — پیکربندی
+
+> **شناسه:** DOC-ENG-CONFIG-17 · **جزء:** پیکربندی (Config) · **جنبه:** خوانای ماشین
+> **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
+
+این جنبه، خلاصهٔ ساختاریافتهٔ خوانا برای ماشین از جزء ارائه می‌کند. این خلاصه توسط ایجنت‌ها و ابزارهای ممیزی مصرف می‌شود و باید با سایر جنبه‌ها همسو باشد.
+
+## مانیفست ساختاریافتهٔ پیکربندی
+
+شناسهٔ یکتا: `engine.config`
+
+```json
+{
+  "id": "engine.config",
+  "name": "Config",
+  "persian_name": "پیکربندی",
+  "number": 4,
+  "layer": 1,
+  "phase": 30,
+  "group": "kernel",
+  "profile": [
+    "shared",
+    "full"
+  ],
+  "survival": "vital",
+  "depends_on": [
+    "engine.environment"
+  ],
+  "swappable": false
+}
+```
