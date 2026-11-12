@@ -1,0 +1,63 @@
+# نمای کلی ممیزی — ممیزی (Audit)
+
+> **شناسه:** DOC-ENG-AUDIT-00 · **جزء:** ممیزی (Audit) · **جنبه:** نمای کلی
+> **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
+
+## تعریف
+
+ثبت تصمیم‌های حساس در ممیزی.
+
+## قرارداد
+
+`EngineContract` · شناسهٔ مانیفست: `engine.audit` · گروه: `security`
+
+## وابستگی‌ها
+
+موتور 33 — Logger (ثبت‌گر)
+
+## مانیفست
+
+```json
+{
+  "id": "engine.audit",
+  "name": "Audit",
+  "persian_name": "ممیزی",
+  "number": 30,
+  "layer": 2,
+  "phase": 390,
+  "group": "security",
+  "profile": [
+    "shared",
+    "full"
+  ],
+  "survival": "non-vital",
+  "depends_on": [
+    "engine.logger"
+  ],
+  "swappable": false
+}
+```
+
+## ساختار ممیزی
+
+این پوشه، ۱۷ جنبهٔ ممیزی عملیاتی برای ممیزی را در بر می‌گیرد. هر فایل با شناسهٔ یکتای `DOC-ENG-AUDIT-XX` قابل‌ارجاع است و `Agent.md` به‌عنوان مکمل خوانای ماشین در کنار آن قرار دارد. این پوشه مستقل است و می‌تواند به مخزن اختصاصی خود استخراج شود.
+
+- [1. هدف و دامنه](01-goal-scope.md) — `DOC-ENG-AUDIT-01`
+- [2. مفاهیم کلیدی](02-concepts.md) — `DOC-ENG-AUDIT-02`
+- [3. معماری و ساختار](03-architecture.md) — `DOC-ENG-AUDIT-03`
+- [4. API عمومی](04-public-api.md) — `DOC-ENG-AUDIT-04`
+- [5. رفتار و منطق](05-behavior.md) — `DOC-ENG-AUDIT-05`
+- [6. پیکربندی](06-config.md) — `DOC-ENG-AUDIT-06`
+- [7. قراردادها](07-contracts.md) — `DOC-ENG-AUDIT-07`
+- [8. توسعه‌پذیری](08-extensibility.md) — `DOC-ENG-AUDIT-08`
+- [9. امنیت](09-security.md) — `DOC-ENG-AUDIT-09`
+- [10. عملکرد](10-performance.md) — `DOC-ENG-AUDIT-10`
+- [11. مدیریت خطا](11-error-handling.md) — `DOC-ENG-AUDIT-11`
+- [12. تست و اعتبارسنجی](12-testing.md) — `DOC-ENG-AUDIT-12`
+- [13. نمونهٔ عملی](13-example.md) — `DOC-ENG-AUDIT-13`
+- [14. معیار پذیرش](14-acceptance.md) — `DOC-ENG-AUDIT-14`
+- [15. محدودیت‌ها](15-limitations.md) — `DOC-ENG-AUDIT-15`
+- [16. منابع و پیوندها](16-references.md) — `DOC-ENG-AUDIT-16`
+- [17. خوانای ماشین](17-machine-readable.md) — `DOC-ENG-AUDIT-17`
+
+- [Agent.md (مکمل ایجنت)](Agent.md) — `DOC-ENG-AUDIT-AGENT`
