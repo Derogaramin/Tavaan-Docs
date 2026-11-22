@@ -1,0 +1,10 @@
+# 4. API عمومی — استقرار و CI/CD
+
+> **شناسه:** DOC-ENG-DEPLOYMENT-AND-CICD-04 · **جزء:** استقرار و CI/CD (Deployment & CI/CD) · **جنبه:** API عمومی
+> **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
+
+این جنبه، سطح API عمومی جزء را مشخص می‌کند: قراردادها، متدها و امضاهایی که دیگر اجزا مجاز به فراخوانی‌شان هستند. ممیزی API تضمین می‌کند که فقط سطح عمومی پایدار و مستند است و جزئیات درونی پنهان می‌مانند.
+
+## در مورد استقرار و CI/CD
+
+API عمومی این موتور قرارداد EngineContract است. پیاده‌سازی `EngineContract` با چرخهٔ `register` / `boot` / `shutdown`. قرارداد اختصاصی این موتور `Engine\\DeploymentAndCICDContract` نام دارد و در `Contracts/` …
