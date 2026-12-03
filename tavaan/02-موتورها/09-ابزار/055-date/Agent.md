@@ -3,20 +3,21 @@
 > **شناسه:** DOC-ENG-DATE-AGENT · **جزء:** تاریخ (Date) · **جنبه:** مکمل ایجنت
 > **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
 
-> این فایل، خلاصهٔ خوانا برای ایجنت از ساختار ممیزی تاریخ است. برای جزئیات Humanized به فایل‌های جنبه‌ای مراجعه کنید.
+> خلاصهٔ خوانا برای ایجنت از ساختار ممیزی. برای جزئیات به فایل‌های جنبه‌ای مراجعه کنید. ایجنت باید طبق محتوای ثبت‌شده پیاده‌سازی کند، نه طبق تصمیم شخصی.
 
 ## شناسایی
 
 - **جزء:** تاریخ (Date)
 - **نوع:** موتور
 - **شناسهٔ مانیفست:** `engine.date`
-- **پیشوند شناسهٔ DOC:** `DOC-ENG-DATE-`
-- **قرارداد:** `EngineContract`
-- **گروه:** utility · **لایه:** 0 · **پروفایل:** ['shared', 'full']
+- **پیشوند DOC:** `DOC-ENG-DATE-`
+- **قرارداد:** `EngineContract` (فضاینام `Engine\DateContract`)
+- **گروه/لایه/فاز:** utility / 0 / 180
+- **پروفایل/بقا:** shared و full / vital
 
 ## شناسه‌های جنبه‌ای
 
-`DOC-ENG-DATE-01`, `DOC-ENG-DATE-02`, `DOC-ENG-DATE-03`, `DOC-ENG-DATE-04`, `DOC-ENG-DATE-05`, `DOC-ENG-DATE-06`, `DOC-ENG-DATE-07`, `DOC-ENG-DATE-08`, `DOC-ENG-DATE-09`, `DOC-ENG-DATE-10`, `DOC-ENG-DATE-11`, `DOC-ENG-DATE-12`, `DOC-ENG-DATE-13`, `DOC-ENG-DATE-14`, `DOC-ENG-DATE-15`, `DOC-ENG-DATE-16`, `DOC-ENG-DATE-17`، و `DOC-ENG-DATE-AGENT` (این فایل).
+`DOC-ENG-DATE-01`, `DOC-ENG-DATE-02`, `DOC-ENG-DATE-03`, `DOC-ENG-DATE-04`, `DOC-ENG-DATE-05`, `DOC-ENG-DATE-06`, `DOC-ENG-DATE-07`, `DOC-ENG-DATE-08`, `DOC-ENG-DATE-09`, `DOC-ENG-DATE-10`, `DOC-ENG-DATE-11`, `DOC-ENG-DATE-12`, `DOC-ENG-DATE-13`, `DOC-ENG-DATE-14`, `DOC-ENG-DATE-15`, `DOC-ENG-DATE-16`, `DOC-ENG-DATE-17`، و `DOC-ENG-DATE-AGENT`.
 
 ## وابستگی‌ها
 
@@ -28,9 +29,13 @@ UtilityException (String/Array/Number/Date/JSON/XML) — همگی سبک و fina
 
 ## چک‌لیست پذیرش (خلاصه)
 
-چک‌لیست پذیرش: قرارداد EngineContract ✓، مانیفست ✓، استثناهای اختصاصی ✓، تست با پوشش ✓، ارزیابی امنیتی ✓، و مستندات با DOC ID ✓.
+- [ ] قرارداد `EngineContract` پیاده‌سازی شده.
+- [ ] چرخهٔ عمر register/boot/shutdown.
+- [ ] مانیفست `engine.date` موجود.
+- [ ] پوشش تست ≥ ۹۰٪.
+- [ ] مستقل و قابل‌استخراج.
 
-## مانیفست ماشین‌خوان
+## مانیفست
 
 ```json
 {
@@ -55,4 +60,9 @@ UtilityException (String/Array/Number/Date/JSON/XML) — همگی سبک و fina
 
 ## رفتار انتظاری از ایجنت
 
-هنگام پیاده‌سازی یا ممیزی تاریخ، ایجنت باید هر ۱۷ جنبه را به‌ترتیب بررسی کند، خروجی را با شناسهٔ `DOC-ENG-DATE-XX` برچسب‌گذاری کند، و چک‌لیست پذیرش را پیش از ادغام تأیید کند. این پوشه مستقل است و قابلیت استخراج به مخزن اختصاصی دارد.
+۱. پوشه را به‌ترتیب از README تا ۱۷ بخواند.
+۲. قرارداد رسمی `EngineContract` را با امضای دقیق پیاده‌سازی کند.
+۳. رفتار را طبق جنبهٔ ۰۵ (نه تفسیر شخصی) پیاده کند.
+۴. خطاها را طبق جنبهٔ ۱۱ پیاده کند.
+۵. چک‌لیست جنبهٔ ۱۴ را پیش از ادغام تأیید کند.
+۶. هیچ تصمیم خارج از مستند نگیرد؛ در صورت نقص، ابتدا مستند تکمیل شود.

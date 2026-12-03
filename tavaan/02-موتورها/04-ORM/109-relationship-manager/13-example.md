@@ -3,8 +3,66 @@
 > **شناسه:** DOC-ENG-RELATIONSHIP-MANAGER-13 · **جزء:** مدیر رابطه (Relationship Manager) · **جنبه:** نمونهٔ عملی
 > **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
 
-این جنبه، یک نمونهٔ عملی ملموس از جزء ارائه می‌کند. ممیزی نمونه تضمین می‌کند که خواننده می‌تواند بدون مراجعه به مستند دیگر، کاربرد جزء را درک کند. نمونه باید کوتاه، کامل و قابل‌اجرا باشد.
+## هدف
 
-## در مورد مدیر رابطه
+یک مثال کامل end-to-end از استفادهٔ این موتور ارائه می‌دهد تا پیاده‌ساز و ایجنت الگوی قطعی داشته باشند.
 
-مانیفست نمونهٔ این موتور (شناسهٔ engine.relationship-manager) در ادامه آمده است؛ این مانیفست نقطهٔ شروع پیاده‌سازی مستقل است.
+## پیش‌نیازها
+
+۱. PHP 8.4 با strict types.
+۲. کانتینر تزریق وابستگی (یا حل دستی وابستگی‌ها).
+۳. پیکربندی طبق جنبهٔ ۰۶.
+
+## سناریو
+
+مدیریت رابطه‌ها (OneToOne/OneToMany/ManyToOne/ManyToMany). در این سناریو، یک فراخواننده این موتور را ثبت، راه‌اندازی و استفاده می‌کند.
+
+## کد کامل
+
+```php
+<?php
+declare(strict_types=1);
+
+use Engine\RelationshipManagerContract;
+
+// ۱) ساخت و تزریق وابستگی‌ها (از طریق قراردادشان)
+/** @var RelationshipManagerContract $obj */
+$obj = new \Engine\DefaultRelationshipManagerImplementation(
+    $config['engine.relationship-manager'] ?? [],
+    $container,
+);
+
+// ۲) چرخهٔ عمر
+$obj->register();
+$obj->boot();
+
+// ۳) استفاده (فقط در حالت Booted)
+try {
+    if ($obj->isHealthy()) {
+        // عملیات اصلی طبق مسئولیت
+        // $result = $obj->...();
+    }
+} catch (\Engine\RelationshipManagerException $e) {
+    // مدیریت خطا طبق جنبهٔ ۱۱
+} finally {
+    $obj->shutdown();
+}
+```
+
+## خروجی مورد انتظار
+
+- پس از `boot()`: `isHealthy()` === true.
+- در صورت ورودی نامعتبر: استثنا با کد `E_RELATIONSHIP-MANAGER_003`.
+- پس از `shutdown()`: حالت Shutdown؛ فراخوانی متد قرارداد استثنا می‌دهد.
+
+## سناریوهای جایگزین
+
+۱. خرابی وابستگی: استثنای `E_RELATIONSHIP-MANAGER_004`.
+۲. swappable: انتخاب پیاده‌سازی جایگزین از پیکربندی.
+
+## چک‌لیست پذیرش
+
+- [ ] مثال end-to-end اجرایی است.
+- [ ] چرخهٔ عمر کامل نشان داده شده.
+- [ ] مدیریت خطا در مثال هست.
+- [ ] خروجی مورد انتظار قطعی است.

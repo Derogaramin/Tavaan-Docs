@@ -3,8 +3,68 @@
 > **شناسه:** DOC-ENG-VALIDATOR-12 · **جزء:** اعتبارسنج (Validator) · **جنبه:** تست و اعتبارسنجی
 > **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
 
-این جنبه، استراتژی تست جزء را شرح می‌دهد. ممیزی تست بررسی می‌کند که پوشش حداقل، انواع تست و معیار پذیرش تعریف شده است. هیچ جزء بدون تست پذیرفته نمی‌شود.
+## هدف
 
-## در مورد اعتبارسنج
+ماتریس تست، fixtures، اهداف پوشش و دروازه‌های CI این موتور را قطعی می‌کند.
 
-تست واحد و یکپارچه متناسب با گروه validation الزامی است. پوشش حداقل تعریف‌شده باید پاس شود و هیچ موتور بدون تست پذیرفته نمی‌شود.
+## ماتریس تست
+
+| رده | نوع | پوشش |
+|---|---|---|
+| Unit | منطق Core | ۱۰۰٪ متدهای عمومی |
+| Integration | قرارداد + وابستگی | سناریوهای جنبهٔ ۱۳ |
+| Error | مسیرهای خطا | همهٔ کدهای جنبهٔ ۱۱ |
+| Boundary | حالت‌های مرزی | جدول جنبهٔ ۰۵ |
+| Performance | اهداف جنبهٔ ۱۰ | p95 |
+
+## Fixtures
+
+۱. پیکربندی نمونه (جنبهٔ ۰۶).
+۲. وابستگی‌های mock از طریق قراردادشان.
+۳. دادهٔ نمونه متناسب با مسئولیت.
+
+## اهداف پوشش
+
+- خطوط: ≥ ۹۰٪.
+- شاخه‌ها: ≥ ۸۵٪.
+- متدهای عمومی قرارداد: ۱۰۰٪.
+
+## نمونهٔ تست
+
+```php
+<?php
+declare(strict_types=1);
+
+use PHPUnit\Framework\TestCase;
+use Engine\ValidatorContract;
+
+final class ValidatorTest extends TestCase
+{
+    public function testLifecycleIsHealthyAfterBoot(): void
+    {
+        $obj = $this->createInstance();
+        $obj->register();
+        $obj->boot();
+        self::assertTrue($obj->isHealthy());
+        $obj->shutdown();
+    }
+
+    private function createInstance(): ValidatorContract
+    {
+        // factory با وابستگی‌های mock
+    }
+}
+```
+
+## دروازه‌های CI
+
+۱. اجرای تست‌ها در هر PR.
+۲. پوشش زیر حد مجاز = رد.
+۳. تحلیل ایستا (سبک کد بومی) باید پاک باشد.
+
+## چک‌لیست پذیرش
+
+- [ ] ماتریس تست کامل است.
+- [ ] fixtures تعریف شده.
+- [ ] اهداف پوشش عددی.
+- [ ] نمونهٔ تست PHP نوشته شده.

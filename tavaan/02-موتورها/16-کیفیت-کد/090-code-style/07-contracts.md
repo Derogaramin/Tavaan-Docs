@@ -3,8 +3,63 @@
 > **شناسه:** DOC-ENG-CODE-STYLE-07 · **جزء:** سبک کد (Code Style) · **جنبه:** قراردادها
 > **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
 
-این جنبه، قراردادها و اینترفیس‌های جزء را فهرست می‌کند. ممیزی قرارداد بررسی می‌کند که هر قرارداد تک‌مسئولیتی، پایدار و با نسخه‌بندی همراه است. قراردادها مرز رسمی میان اجزا هستند.
+## هدف
 
-## در مورد سبک کد
+قرارداد رسمی و جانبی این موتور را با امضای PHP و نسخه‌بندی قطعی می‌کند.
 
-قرارداد رسمی: EngineContract (شناسهٔ مانیفست: engine.code-style). این قرارداد مرز پایدار میان موتور و فراخواننده‌هاست و باید تک‌مسئولیتی و با نسخه‌بندی باشد.
+## قرارداد رسمی
+
+```php
+<?php
+declare(strict_types=1);
+
+namespace Engine;
+
+interface CodeStyleContract extends EngineContract
+{
+    public function register(): void;
+    public function boot(): void;
+    public function shutdown(): void;
+    public function isHealthy(): bool;
+}
+```
+
+## توضیح قرارداد
+
+پیاده‌سازی `EngineContract` با چرخهٔ `register` / `boot` / `shutdown`. قرارداد اختصاصی این موتور `Engine\\CodeStyleContract` نام دارد و در `Contracts/` هر بسته قرار می‌گیرد. هر قرارداد کوچک و تخصصی است (Interface Segregation) و پیاده‌سازی‌های جایگزین آن با رعایت `swappable`/`fixed` در مانیفست مشخص م…
+
+## متدهای قرارداد (مشخصات)
+
+هر متد قرارداد باید این مشخصات را داشته باشد:
+۱. **پیش‌شرط**: چه حالتی لازم است (مثلاً state==Booted).
+۲. **پس‌شرط**: چه تضمینی پس از اجرا.
+۳. **استثنا**: در چه شرایطی کدام استثنا.
+۴. **ایدیومپتنسی**: آیا فراخوانی مجدد امن است.
+
+| متد | پیش‌شرط | پس‌شرط | استثنا |
+|---|---|---|---|
+| register | — | حالت Registered | EngineStateException |
+| boot | Registered | حالت Booted | EngineStateException |
+| shutdown | Booted | حالت Shutdown | — |
+
+## قراردادهای جانبی
+
+در صورت نیاز به segregation بیشتر (Interface Segregation)، قراردادهای کوچک‌تر (read-only, write-only) باید در همان فضاینام تعریف شوند و در این فایل فهرست گردند.
+
+## نسخه‌بندی قرارداد
+
+- نسخهٔ قرارداد در مانیفست (جنبهٔ ۱۷) ثبت می‌شود.
+- تغییر breaking نیازمند ADR و نسخهٔ جدید است.
+- پیاده‌سازی‌های جایگزین (swappable) باید همان نسخهٔ قرارداد را ارضا کنند.
+
+## swappable
+
+- swappable: `n/a` (موتورها) / min_implementations: `2` (سرویس‌ها).
+- در صورت swappable=true، حداقل دو پیاده‌سازی باید موجود باشد.
+
+## چک‌لیست پذیرش
+
+- [ ] قرارداد رسمی PHP نوشته شده.
+- [ ] هر متد پیش/پس‌شرط و استثنای مشخص دارد.
+- [ ] قراردادهای جانبی فهرست شده.
+- [ ] نسخه‌بندی تعریف شده.

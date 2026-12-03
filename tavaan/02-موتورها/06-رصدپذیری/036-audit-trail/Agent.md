@@ -3,20 +3,21 @@
 > **شناسه:** DOC-ENG-AUDIT-TRAIL-AGENT · **جزء:** رد ممیزی (Audit Trail) · **جنبه:** مکمل ایجنت
 > **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
 
-> این فایل، خلاصهٔ خوانا برای ایجنت از ساختار ممیزی رد ممیزی است. برای جزئیات Humanized به فایل‌های جنبه‌ای مراجعه کنید.
+> خلاصهٔ خوانا برای ایجنت از ساختار ممیزی. برای جزئیات به فایل‌های جنبه‌ای مراجعه کنید. ایجنت باید طبق محتوای ثبت‌شده پیاده‌سازی کند، نه طبق تصمیم شخصی.
 
 ## شناسایی
 
 - **جزء:** رد ممیزی (Audit Trail)
 - **نوع:** موتور
 - **شناسهٔ مانیفست:** `engine.audit-trail`
-- **پیشوند شناسهٔ DOC:** `DOC-ENG-AUDIT-TRAIL-`
-- **قرارداد:** `EngineContract`
-- **گروه:** observability · **لایه:** 2 · **پروفایل:** ['shared', 'full']
+- **پیشوند DOC:** `DOC-ENG-AUDIT-TRAIL-`
+- **قرارداد:** `EngineContract` (فضاینام `Engine\AuditTrailContract`)
+- **گروه/لایه/فاز:** observability / 2 / 480
+- **پروفایل/بقا:** shared و full / non-vital
 
 ## شناسه‌های جنبه‌ای
 
-`DOC-ENG-AUDIT-TRAIL-01`, `DOC-ENG-AUDIT-TRAIL-02`, `DOC-ENG-AUDIT-TRAIL-03`, `DOC-ENG-AUDIT-TRAIL-04`, `DOC-ENG-AUDIT-TRAIL-05`, `DOC-ENG-AUDIT-TRAIL-06`, `DOC-ENG-AUDIT-TRAIL-07`, `DOC-ENG-AUDIT-TRAIL-08`, `DOC-ENG-AUDIT-TRAIL-09`, `DOC-ENG-AUDIT-TRAIL-10`, `DOC-ENG-AUDIT-TRAIL-11`, `DOC-ENG-AUDIT-TRAIL-12`, `DOC-ENG-AUDIT-TRAIL-13`, `DOC-ENG-AUDIT-TRAIL-14`, `DOC-ENG-AUDIT-TRAIL-15`, `DOC-ENG-AUDIT-TRAIL-16`, `DOC-ENG-AUDIT-TRAIL-17`، و `DOC-ENG-AUDIT-TRAIL-AGENT` (این فایل).
+`DOC-ENG-AUDIT-TRAIL-01`, `DOC-ENG-AUDIT-TRAIL-02`, `DOC-ENG-AUDIT-TRAIL-03`, `DOC-ENG-AUDIT-TRAIL-04`, `DOC-ENG-AUDIT-TRAIL-05`, `DOC-ENG-AUDIT-TRAIL-06`, `DOC-ENG-AUDIT-TRAIL-07`, `DOC-ENG-AUDIT-TRAIL-08`, `DOC-ENG-AUDIT-TRAIL-09`, `DOC-ENG-AUDIT-TRAIL-10`, `DOC-ENG-AUDIT-TRAIL-11`, `DOC-ENG-AUDIT-TRAIL-12`, `DOC-ENG-AUDIT-TRAIL-13`, `DOC-ENG-AUDIT-TRAIL-14`, `DOC-ENG-AUDIT-TRAIL-15`, `DOC-ENG-AUDIT-TRAIL-16`, `DOC-ENG-AUDIT-TRAIL-17`، و `DOC-ENG-AUDIT-TRAIL-AGENT`.
 
 ## وابستگی‌ها
 
@@ -28,9 +29,13 @@ InfrastructureException (Logger/Cache/Queue) زمانی که خود زیرساخ
 
 ## چک‌لیست پذیرش (خلاصه)
 
-چک‌لیست پذیرش: قرارداد EngineContract ✓، مانیفست ✓، استثناهای اختصاصی ✓، تست با پوشش ✓، ارزیابی امنیتی ✓، و مستندات با DOC ID ✓.
+- [ ] قرارداد `EngineContract` پیاده‌سازی شده.
+- [ ] چرخهٔ عمر register/boot/shutdown.
+- [ ] مانیفست `engine.audit-trail` موجود.
+- [ ] پوشش تست ≥ ۹۰٪.
+- [ ] مستقل و قابل‌استخراج.
 
-## مانیفست ماشین‌خوان
+## مانیفست
 
 ```json
 {
@@ -56,4 +61,9 @@ InfrastructureException (Logger/Cache/Queue) زمانی که خود زیرساخ
 
 ## رفتار انتظاری از ایجنت
 
-هنگام پیاده‌سازی یا ممیزی رد ممیزی، ایجنت باید هر ۱۷ جنبه را به‌ترتیب بررسی کند، خروجی را با شناسهٔ `DOC-ENG-AUDIT-TRAIL-XX` برچسب‌گذاری کند، و چک‌لیست پذیرش را پیش از ادغام تأیید کند. این پوشه مستقل است و قابلیت استخراج به مخزن اختصاصی دارد.
+۱. پوشه را به‌ترتیب از README تا ۱۷ بخواند.
+۲. قرارداد رسمی `EngineContract` را با امضای دقیق پیاده‌سازی کند.
+۳. رفتار را طبق جنبهٔ ۰۵ (نه تفسیر شخصی) پیاده کند.
+۴. خطاها را طبق جنبهٔ ۱۱ پیاده کند.
+۵. چک‌لیست جنبهٔ ۱۴ را پیش از ادغام تأیید کند.
+۶. هیچ تصمیم خارج از مستند نگیرد؛ در صورت نقص، ابتدا مستند تکمیل شود.

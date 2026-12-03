@@ -3,20 +3,21 @@
 > **شناسه:** DOC-ENG-CLI-AGENT · **جزء:** خط فرمان (CLI) · **جنبه:** مکمل ایجنت
 > **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
 
-> این فایل، خلاصهٔ خوانا برای ایجنت از ساختار ممیزی خط فرمان است. برای جزئیات Humanized به فایل‌های جنبه‌ای مراجعه کنید.
+> خلاصهٔ خوانا برای ایجنت از ساختار ممیزی. برای جزئیات به فایل‌های جنبه‌ای مراجعه کنید. ایجنت باید طبق محتوای ثبت‌شده پیاده‌سازی کند، نه طبق تصمیم شخصی.
 
 ## شناسایی
 
 - **جزء:** خط فرمان (CLI)
 - **نوع:** موتور
 - **شناسهٔ مانیفست:** `engine.cli`
-- **پیشوند شناسهٔ DOC:** `DOC-ENG-CLI-`
-- **قرارداد:** `EngineContract`
-- **گروه:** server · **لایه:** 2 · **پروفایل:** ['shared', 'full']
+- **پیشوند DOC:** `DOC-ENG-CLI-`
+- **قرارداد:** `EngineContract` (فضاینام `Engine\CliContract`)
+- **گروه/لایه/فاز:** server / 2 / 750
+- **پروفایل/بقا:** shared و full / vital
 
 ## شناسه‌های جنبه‌ای
 
-`DOC-ENG-CLI-01`, `DOC-ENG-CLI-02`, `DOC-ENG-CLI-03`, `DOC-ENG-CLI-04`, `DOC-ENG-CLI-05`, `DOC-ENG-CLI-06`, `DOC-ENG-CLI-07`, `DOC-ENG-CLI-08`, `DOC-ENG-CLI-09`, `DOC-ENG-CLI-10`, `DOC-ENG-CLI-11`, `DOC-ENG-CLI-12`, `DOC-ENG-CLI-13`, `DOC-ENG-CLI-14`, `DOC-ENG-CLI-15`, `DOC-ENG-CLI-16`, `DOC-ENG-CLI-17`، و `DOC-ENG-CLI-AGENT` (این فایل).
+`DOC-ENG-CLI-01`, `DOC-ENG-CLI-02`, `DOC-ENG-CLI-03`, `DOC-ENG-CLI-04`, `DOC-ENG-CLI-05`, `DOC-ENG-CLI-06`, `DOC-ENG-CLI-07`, `DOC-ENG-CLI-08`, `DOC-ENG-CLI-09`, `DOC-ENG-CLI-10`, `DOC-ENG-CLI-11`, `DOC-ENG-CLI-12`, `DOC-ENG-CLI-13`, `DOC-ENG-CLI-14`, `DOC-ENG-CLI-15`, `DOC-ENG-CLI-16`, `DOC-ENG-CLI-17`، و `DOC-ENG-CLI-AGENT`.
 
 ## وابستگی‌ها
 
@@ -28,9 +29,13 @@ ServerException (Port/Preload/CLI)؛ CliException (CommandNotFound/Execution/Arg
 
 ## چک‌لیست پذیرش (خلاصه)
 
-چک‌لیست پذیرش: قرارداد EngineContract ✓، مانیفست ✓، استثناهای اختصاصی ✓، تست با پوشش ✓، ارزیابی امنیتی ✓، و مستندات با DOC ID ✓.
+- [ ] قرارداد `EngineContract` پیاده‌سازی شده.
+- [ ] چرخهٔ عمر register/boot/shutdown.
+- [ ] مانیفست `engine.cli` موجود.
+- [ ] پوشش تست ≥ ۹۰٪.
+- [ ] مستقل و قابل‌استخراج.
 
-## مانیفست ماشین‌خوان
+## مانیفست
 
 ```json
 {
@@ -55,4 +60,9 @@ ServerException (Port/Preload/CLI)؛ CliException (CommandNotFound/Execution/Arg
 
 ## رفتار انتظاری از ایجنت
 
-هنگام پیاده‌سازی یا ممیزی خط فرمان، ایجنت باید هر ۱۷ جنبه را به‌ترتیب بررسی کند، خروجی را با شناسهٔ `DOC-ENG-CLI-XX` برچسب‌گذاری کند، و چک‌لیست پذیرش را پیش از ادغام تأیید کند. این پوشه مستقل است و قابلیت استخراج به مخزن اختصاصی دارد.
+۱. پوشه را به‌ترتیب از README تا ۱۷ بخواند.
+۲. قرارداد رسمی `EngineContract` را با امضای دقیق پیاده‌سازی کند.
+۳. رفتار را طبق جنبهٔ ۰۵ (نه تفسیر شخصی) پیاده کند.
+۴. خطاها را طبق جنبهٔ ۱۱ پیاده کند.
+۵. چک‌لیست جنبهٔ ۱۴ را پیش از ادغام تأیید کند.
+۶. هیچ تصمیم خارج از مستند نگیرد؛ در صورت نقص، ابتدا مستند تکمیل شود.

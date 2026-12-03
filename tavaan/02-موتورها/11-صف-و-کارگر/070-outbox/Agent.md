@@ -3,20 +3,21 @@
 > **شناسه:** DOC-ENG-OUTBOX-AGENT · **جزء:** صندوق خروجی (Outbox) · **جنبه:** مکمل ایجنت
 > **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
 
-> این فایل، خلاصهٔ خوانا برای ایجنت از ساختار ممیزی صندوق خروجی است. برای جزئیات Humanized به فایل‌های جنبه‌ای مراجعه کنید.
+> خلاصهٔ خوانا برای ایجنت از ساختار ممیزی. برای جزئیات به فایل‌های جنبه‌ای مراجعه کنید. ایجنت باید طبق محتوای ثبت‌شده پیاده‌سازی کند، نه طبق تصمیم شخصی.
 
 ## شناسایی
 
 - **جزء:** صندوق خروجی (Outbox)
 - **نوع:** موتور
 - **شناسهٔ مانیفست:** `engine.outbox`
-- **پیشوند شناسهٔ DOC:** `DOC-ENG-OUTBOX-`
-- **قرارداد:** `EngineContract`
-- **گروه:** queue · **لایه:** 2 · **پروفایل:** ['shared', 'full']
+- **پیشوند DOC:** `DOC-ENG-OUTBOX-`
+- **قرارداد:** `EngineContract` (فضاینام `Engine\OutboxContract`)
+- **گروه/لایه/فاز:** queue / 2 / 680
+- **پروفایل/بقا:** shared و full / non-vital
 
 ## شناسه‌های جنبه‌ای
 
-`DOC-ENG-OUTBOX-01`, `DOC-ENG-OUTBOX-02`, `DOC-ENG-OUTBOX-03`, `DOC-ENG-OUTBOX-04`, `DOC-ENG-OUTBOX-05`, `DOC-ENG-OUTBOX-06`, `DOC-ENG-OUTBOX-07`, `DOC-ENG-OUTBOX-08`, `DOC-ENG-OUTBOX-09`, `DOC-ENG-OUTBOX-10`, `DOC-ENG-OUTBOX-11`, `DOC-ENG-OUTBOX-12`, `DOC-ENG-OUTBOX-13`, `DOC-ENG-OUTBOX-14`, `DOC-ENG-OUTBOX-15`, `DOC-ENG-OUTBOX-16`, `DOC-ENG-OUTBOX-17`، و `DOC-ENG-OUTBOX-AGENT` (این فایل).
+`DOC-ENG-OUTBOX-01`, `DOC-ENG-OUTBOX-02`, `DOC-ENG-OUTBOX-03`, `DOC-ENG-OUTBOX-04`, `DOC-ENG-OUTBOX-05`, `DOC-ENG-OUTBOX-06`, `DOC-ENG-OUTBOX-07`, `DOC-ENG-OUTBOX-08`, `DOC-ENG-OUTBOX-09`, `DOC-ENG-OUTBOX-10`, `DOC-ENG-OUTBOX-11`, `DOC-ENG-OUTBOX-12`, `DOC-ENG-OUTBOX-13`, `DOC-ENG-OUTBOX-14`, `DOC-ENG-OUTBOX-15`, `DOC-ENG-OUTBOX-16`, `DOC-ENG-OUTBOX-17`، و `DOC-ENG-OUTBOX-AGENT`.
 
 ## وابستگی‌ها
 
@@ -28,9 +29,13 @@ QueueException (Enqueue/Dequeue/Worker)؛ WorkerException (Start/Loop/Stop).
 
 ## چک‌لیست پذیرش (خلاصه)
 
-چک‌لیست پذیرش: قرارداد EngineContract ✓، مانیفست ✓، استثناهای اختصاصی ✓، تست با پوشش ✓، ارزیابی امنیتی ✓، و مستندات با DOC ID ✓.
+- [ ] قرارداد `EngineContract` پیاده‌سازی شده.
+- [ ] چرخهٔ عمر register/boot/shutdown.
+- [ ] مانیفست `engine.outbox` موجود.
+- [ ] پوشش تست ≥ ۹۰٪.
+- [ ] مستقل و قابل‌استخراج.
 
-## مانیفست ماشین‌خوان
+## مانیفست
 
 ```json
 {
@@ -56,4 +61,9 @@ QueueException (Enqueue/Dequeue/Worker)؛ WorkerException (Start/Loop/Stop).
 
 ## رفتار انتظاری از ایجنت
 
-هنگام پیاده‌سازی یا ممیزی صندوق خروجی، ایجنت باید هر ۱۷ جنبه را به‌ترتیب بررسی کند، خروجی را با شناسهٔ `DOC-ENG-OUTBOX-XX` برچسب‌گذاری کند، و چک‌لیست پذیرش را پیش از ادغام تأیید کند. این پوشه مستقل است و قابلیت استخراج به مخزن اختصاصی دارد.
+۱. پوشه را به‌ترتیب از README تا ۱۷ بخواند.
+۲. قرارداد رسمی `EngineContract` را با امضای دقیق پیاده‌سازی کند.
+۳. رفتار را طبق جنبهٔ ۰۵ (نه تفسیر شخصی) پیاده کند.
+۴. خطاها را طبق جنبهٔ ۱۱ پیاده کند.
+۵. چک‌لیست جنبهٔ ۱۴ را پیش از ادغام تأیید کند.
+۶. هیچ تصمیم خارج از مستند نگیرد؛ در صورت نقص، ابتدا مستند تکمیل شود.

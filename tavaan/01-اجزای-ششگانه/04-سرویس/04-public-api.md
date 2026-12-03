@@ -1,10 +1,74 @@
-# 4. API عمومی — سرویس
+# 4. API عمومی — 0104
 
-> **شناسه:** DOC-SRV-04 · **جزء:** سرویس (Service) · **جنبه:** API عمومی
+> **شناسه:** DOC-TYPE-0104-04 · **جزء:** 0104 (0104) · **جنبه:** API عمومی
 > **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
 
-این جنبه، سطح API عمومی جزء را مشخص می‌کند: قراردادها، متدها و امضاهایی که دیگر اجزا مجاز به فراخوانی‌شان هستند. ممیزی API تضمین می‌کند که فقط سطح عمومی پایدار و مستند است و جزئیات درونی پنهان می‌مانند.
+## هدف
 
-## در مورد سرویس
+رابط عمومی (Public API) این قالب نوع را با امضای دقیق PHP 8.4 قطعی می‌کند تا فراخواننده دقیقاً بداند چه متدهایی موجودند.
 
-ServiceContract که قرارداد دامنه‌ای مانند PaymentContract یا IdentityContract را گسترش می‌دهد. ماژول‌ها فقط به قرارداد وابسته‌اند نه به پیاده‌سازی.
+## رابط رسمی
+
+قرارداد رسمی `EngineContract` در فضاینام `Engine\0104Contract` قرار می‌گیرد:
+
+```php
+<?php
+declare(strict_types=1);
+
+namespace Engine;
+
+interface 0104Contract extends EngineContract
+{
+    public function register(): void;
+    public function boot(): void;
+    public function shutdown(): void;
+    public function isHealthy(): bool;
+}
+```
+
+## متدها
+
+| متد | امضا | بازگشت | استثنا |
+|---|---|---|---|
+| register | `register(): void` | void | `EngineStateException` |
+| boot | `boot(): void` | void | `EngineStateException` |
+| shutdown | `shutdown(): void` | void | — |
+| isHealthy | `isHealthy(): bool` | bool | — |
+
+> برای سرویس‌ها: `resolve()` استثنای `Service\ServiceException` می‌دهد و `isAvailable()` وضعیت آماده‌بودن را برمی‌گرداند.
+
+## قواعد نام‌گذاری
+
+۱. متدهای قرارداد با فعل شروع می‌شوند (register, boot, resolve, is...).
+۲. نوع‌دهی کامل (strict types) الزامی است.
+۳. هیچ متد public خارج از قرارداد نباشد.
+
+## پایداری API
+
+- این قرارداد نسخه‌بندی می‌شود (جنبهٔ ۰۷).
+- افزودن متد مجاز است؛ حذف یا تغییر امضا breaking است و نیاز به ADR دارد.
+- رفتار متدها در جنبهٔ ۰۵ قطعی شده است.
+
+## نمونهٔ فراخوانی
+
+```php
+<?php
+declare(strict_types=1);
+
+use Engine\0104Contract;
+
+/** @var Engine\0104Contract $obj */
+$obj->register();
+$obj->boot();
+if ($obj->isHealthy()) {
+    // عملیات اصلی طبق مسئولیت
+}
+$obj->shutdown();
+```
+
+## چک‌لیست پذیرش
+
+- [ ] رابط PHP با امضای دقیق نوشته شده.
+- [ ] هر متد پارامتر/بازگشت/استثنای مشخص دارد.
+- [ ] قواعد نام‌گذاری رعایت شده.
+- [ ] پایداری API تعریف شده.

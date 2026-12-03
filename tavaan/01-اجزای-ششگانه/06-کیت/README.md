@@ -1,44 +1,55 @@
-# نمای کلی ممیزی — کیت (Kit)
+# نمای کلی ممیزی — 0106 (0106)
 
-> **شناسه:** DOC-KIT-00 · **جزء:** کیت (Kit) · **جنبه:** نمای کلی
+> **شناسه:** DOC-TYPE-0106-00 · **جزء:** 0106 (0106) · **جنبه:** نمای کلی
 > **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
 
 ## تعریف
 
-ترکیب‌بندی آماده از ماژول، پلاگین، سرویس و تم.
+# کیت (Kit)
 
 ## قرارداد
 
-`KitContract` با متدهای کلیدی: `install / enable / disable / uninstall / dependencies / activation_order`.
+`EngineContract` · شناسهٔ مانیفست: `قالب نوع.0106` · گروه: `` · لایه: `` · پروفایل: `shared` · بقا: `غیرحیاتی`
 
-## قواعد سخت
+## وابستگی‌ها
 
-کد تکراری تولید نمی‌کند؛ ترکیب‌بندی، وابستگی‌ها و ترتیب فعال‌سازی را تعریف می‌کند.
+—
 
-## نمونه‌ها
+## مانیفست
 
-shop-kit، blog-kit، corporate-kit، startup-kit، news-kit، lms-kit، health-kit
+```json
+{}
+```
 
-## ساختار ممیزی
+## استقلال
 
-این پوشه، 17 جنبهٔ ممیزی عملیاتی برای کیت را در بر می‌گیرد. هر فایل با شناسهٔ یکتای `DOC-KIT-XX` قابل‌ارجاع است و `Agent.md` به‌عنوان مکمل خوانای ماشین در کنار آن قرار دارد.
+این پوشه **مستقل** است: تعریف، قرارداد، رفتار، پیکربندی، امنیت، خطا، تست، مثال و معیار پذیرش را در خود دارد و می‌تواند به مخزن اختصاصی استخراج شود و در پروژه‌ای غیر از فریمورک Tavaan به‌کار رود. وابستگی‌ها فقط از طریق قراردادشان حل می‌شوند.
 
-- [1. هدف و دامنه](01-goal-scope.md) — `DOC-KIT-01`
-- [2. مفاهیم کلیدی](02-concepts.md) — `DOC-KIT-02`
-- [3. معماری و ساختار](03-architecture.md) — `DOC-KIT-03`
-- [4. API عمومی](04-public-api.md) — `DOC-KIT-04`
-- [5. رفتار و منطق](05-behavior.md) — `DOC-KIT-05`
-- [6. پیکربندی](06-config.md) — `DOC-KIT-06`
-- [7. قراردادها](07-contracts.md) — `DOC-KIT-07`
-- [8. توسعه‌پذیری](08-extensibility.md) — `DOC-KIT-08`
-- [9. امنیت](09-security.md) — `DOC-KIT-09`
-- [10. عملکرد](10-performance.md) — `DOC-KIT-10`
-- [11. مدیریت خطا](11-error-handling.md) — `DOC-KIT-11`
-- [12. تست و اعتبارسنجی](12-testing.md) — `DOC-KIT-12`
-- [13. نمونهٔ عملی](13-example.md) — `DOC-KIT-13`
-- [14. معیار پذیرش](14-acceptance.md) — `DOC-KIT-14`
-- [15. محدودیت‌ها](15-limitations.md) — `DOC-KIT-15`
-- [16. منابع و پیوندها](16-references.md) — `DOC-KIT-16`
-- [17. خوانای ماشین](17-machine-readable.md) — `DOC-KIT-17`
+## ساختار ممیزی (۱۷ جنبه + مکمل)
 
-- [Agent.md (مکمل ایجنت)](Agent.md) — `DOC-KIT-AGENT`
+- [1. هدف و دامنه](01-goal-scope.md) — `DOC-TYPE-0106-01`
+- [2. مفاهیم کلیدی](02-concepts.md) — `DOC-TYPE-0106-02`
+- [3. معماری و ساختار](03-architecture.md) — `DOC-TYPE-0106-03`
+- [4. API عمومی](04-public-api.md) — `DOC-TYPE-0106-04`
+- [5. رفتار و منطق](05-behavior.md) — `DOC-TYPE-0106-05`
+- [6. پیکربندی](06-config.md) — `DOC-TYPE-0106-06`
+- [7. قراردادها](07-contracts.md) — `DOC-TYPE-0106-07`
+- [8. توسعه‌پذیری](08-extensibility.md) — `DOC-TYPE-0106-08`
+- [9. امنیت](09-security.md) — `DOC-TYPE-0106-09`
+- [10. عملکرد](10-performance.md) — `DOC-TYPE-0106-10`
+- [11. مدیریت خطا](11-error-handling.md) — `DOC-TYPE-0106-11`
+- [12. تست و اعتبارسنجی](12-testing.md) — `DOC-TYPE-0106-12`
+- [13. نمونهٔ عملی](13-example.md) — `DOC-TYPE-0106-13`
+- [14. معیار پذیرش](14-acceptance.md) — `DOC-TYPE-0106-14`
+- [15. محدودیت‌ها](15-limitations.md) — `DOC-TYPE-0106-15`
+- [16. منابع و پیوندها](16-references.md) — `DOC-TYPE-0106-16`
+- [17. خوانای ماشین](17-machine-readable.md) — `DOC-TYPE-0106-17`
+
+- [Agent.md (مکمل ایجنت)](Agent.md) — `DOC-TYPE-0106-AGENT`
+
+## چک‌لیست سریع پذیرش
+
+- [ ] قرارداد با امضای دقیق پیاده‌سازی شده.
+- [ ] چرخهٔ عمر کامل.
+- [ ] پوشش تست ≥ ۹۰٪.
+- [ ] مستقل و قابل‌استخراج.

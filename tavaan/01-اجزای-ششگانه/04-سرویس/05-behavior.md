@@ -1,10 +1,73 @@
-# 5. رفتار و منطق — سرویس
+# 5. رفتار و منطق — 0104
 
-> **شناسه:** DOC-SRV-05 · **جزء:** سرویس (Service) · **جنبه:** رفتار و منطق
+> **شناسه:** DOC-TYPE-0104-05 · **جزء:** 0104 (0104) · **جنبه:** رفتار و منطق
 > **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
 
-این جنبه، رفتار و منطق درونی جزء را شرح می‌دهد: چرخهٔ عمر، الگوریتم‌ها و حالت‌ها. ممیزی رفتار بررسی می‌کند که منطق قطعی، قابل‌تست و بدون عارضهٔ جانبی پنهان است.
+## هدف
 
-## در مورد سرویس
+رفتار، چرخهٔ عمر، الگوریتم و حالت‌های مرزی این قالب نوع را قطعی می‌کند تا هیچ رفتار تعریف‌نشده‌ای باقی نماند.
 
-انتخاب پیاده‌سازی در زمان اجرا بر اساس config انجام می‌شود و فراخواننده همواره از طریق قرارداد با سرویس کار می‌کند.
+## ماشین حالت
+
+```
+        register()           boot()
+[Unregistered] ──────▶ [Registered] ──────▶ [Booted]
+                                              │
+                                              │ shutdown()
+                                              ▼
+                                         [Shutdown]
+```
+
+قواعد:
+۱. انتقال خارج از مسیر بالا باید استثنا دهد.
+۲. پس از Shutdown، تنها `register()` مجاز است (چرخهٔ جدید).
+۳. هر متد قرارداد فقط در حالت Booted کار می‌کند (مگر `register`/`shutdown`).
+
+## الگوریتم اصلی (شبه‌کد)
+
+```
+FUNCTION boot():
+    load config (aspect 06)
+    resolve dependencies via their contracts
+    initialize internal state
+    state := Booted
+    IF survival == 'vital' AND not ready:
+        RAISE EngineStateException
+
+FUNCTION main_operation():
+    PRE: state == Booted
+    validate input
+    perform responsibility
+    ON ERROR: raise typed exception (aspect 11)
+    return result
+
+FUNCTION shutdown():
+    release resources
+    state := Shutdown
+```
+
+## حالت‌های مرزی
+
+| حالت | رفتار مورد انتظار |
+|---|---|
+| ورودی نامعتبر | استثنای اعتبارسنجی (جنبهٔ ۱۱) |
+| وابستگی در دسترس نیست | استثنای وابستگی + (در صورت غیرحیاتی) ادامه |
+| منابع تمام | رد درخواست با استثنا |
+| shutdown دوبار | Idempotent؛ بار دوم no-op |
+
+## رفتار هم‌زمانی
+
+۱. این قالب نوع باید thread-safe در معنای PHP (per-request) باشد.
+۲. حالت مشترک باید محافظت‌شده باشد.
+۳. در Profile Worker، باید reentrant باشد.
+
+## رفتار در حالت بقا
+
+در صورت خرابی، چون بقا =  است، رفتار طبق ADR-014 تعیین می‌شود.
+
+## چک‌لیست پذیرش
+
+- [ ] ماشین حالت رسم‌بندی شده.
+- [ ] الگوریتم اصلی شبه‌کد دارد.
+- [ ] حالت‌های مرزی پوشش داده شده.
+- [ ] رفتار هم‌زمانی و بقا قطعی است.

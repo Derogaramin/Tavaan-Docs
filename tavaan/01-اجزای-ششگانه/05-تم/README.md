@@ -1,44 +1,55 @@
-# نمای کلی ممیزی — تم (Theme)
+# نمای کلی ممیزی — 0105 (0105)
 
-> **شناسه:** DOC-THM-00 · **جزء:** تم (Theme) · **جنبه:** نمای کلی
+> **شناسه:** DOC-TYPE-0105-00 · **جزء:** 0105 (0105) · **جنبه:** نمای کلی
 > **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
 
 ## تعریف
 
-فراهم کردن ویوها، استایل‌ها و اسکریپت‌های آماده.
+# تم (Theme)
 
 ## قرارداد
 
-`ThemeContract` با متدهای کلیدی: `render / assets / layout / parent`.
+`EngineContract` · شناسهٔ مانیفست: `قالب نوع.0105` · گروه: `` · لایه: `` · پروفایل: `shared` · بقا: `غیرحیاتی`
 
-## قواعد سخت
+## وابستگی‌ها
 
-فقط لایهٔ نمایشی است؛ منطق کسب‌وکار یا دسترسی مستقیم به زیرساخت ممنوع؛ باید RTL پشتیبانی کند.
+—
 
-## نمونه‌ها
+## مانیفست
 
-blog-default، shop-modern، admin-panel، email-template، print-template، lms-modern
+```json
+{}
+```
 
-## ساختار ممیزی
+## استقلال
 
-این پوشه، 17 جنبهٔ ممیزی عملیاتی برای تم را در بر می‌گیرد. هر فایل با شناسهٔ یکتای `DOC-THM-XX` قابل‌ارجاع است و `Agent.md` به‌عنوان مکمل خوانای ماشین در کنار آن قرار دارد.
+این پوشه **مستقل** است: تعریف، قرارداد، رفتار، پیکربندی، امنیت، خطا، تست، مثال و معیار پذیرش را در خود دارد و می‌تواند به مخزن اختصاصی استخراج شود و در پروژه‌ای غیر از فریمورک Tavaan به‌کار رود. وابستگی‌ها فقط از طریق قراردادشان حل می‌شوند.
 
-- [1. هدف و دامنه](01-goal-scope.md) — `DOC-THM-01`
-- [2. مفاهیم کلیدی](02-concepts.md) — `DOC-THM-02`
-- [3. معماری و ساختار](03-architecture.md) — `DOC-THM-03`
-- [4. API عمومی](04-public-api.md) — `DOC-THM-04`
-- [5. رفتار و منطق](05-behavior.md) — `DOC-THM-05`
-- [6. پیکربندی](06-config.md) — `DOC-THM-06`
-- [7. قراردادها](07-contracts.md) — `DOC-THM-07`
-- [8. توسعه‌پذیری](08-extensibility.md) — `DOC-THM-08`
-- [9. امنیت](09-security.md) — `DOC-THM-09`
-- [10. عملکرد](10-performance.md) — `DOC-THM-10`
-- [11. مدیریت خطا](11-error-handling.md) — `DOC-THM-11`
-- [12. تست و اعتبارسنجی](12-testing.md) — `DOC-THM-12`
-- [13. نمونهٔ عملی](13-example.md) — `DOC-THM-13`
-- [14. معیار پذیرش](14-acceptance.md) — `DOC-THM-14`
-- [15. محدودیت‌ها](15-limitations.md) — `DOC-THM-15`
-- [16. منابع و پیوندها](16-references.md) — `DOC-THM-16`
-- [17. خوانای ماشین](17-machine-readable.md) — `DOC-THM-17`
+## ساختار ممیزی (۱۷ جنبه + مکمل)
 
-- [Agent.md (مکمل ایجنت)](Agent.md) — `DOC-THM-AGENT`
+- [1. هدف و دامنه](01-goal-scope.md) — `DOC-TYPE-0105-01`
+- [2. مفاهیم کلیدی](02-concepts.md) — `DOC-TYPE-0105-02`
+- [3. معماری و ساختار](03-architecture.md) — `DOC-TYPE-0105-03`
+- [4. API عمومی](04-public-api.md) — `DOC-TYPE-0105-04`
+- [5. رفتار و منطق](05-behavior.md) — `DOC-TYPE-0105-05`
+- [6. پیکربندی](06-config.md) — `DOC-TYPE-0105-06`
+- [7. قراردادها](07-contracts.md) — `DOC-TYPE-0105-07`
+- [8. توسعه‌پذیری](08-extensibility.md) — `DOC-TYPE-0105-08`
+- [9. امنیت](09-security.md) — `DOC-TYPE-0105-09`
+- [10. عملکرد](10-performance.md) — `DOC-TYPE-0105-10`
+- [11. مدیریت خطا](11-error-handling.md) — `DOC-TYPE-0105-11`
+- [12. تست و اعتبارسنجی](12-testing.md) — `DOC-TYPE-0105-12`
+- [13. نمونهٔ عملی](13-example.md) — `DOC-TYPE-0105-13`
+- [14. معیار پذیرش](14-acceptance.md) — `DOC-TYPE-0105-14`
+- [15. محدودیت‌ها](15-limitations.md) — `DOC-TYPE-0105-15`
+- [16. منابع و پیوندها](16-references.md) — `DOC-TYPE-0105-16`
+- [17. خوانای ماشین](17-machine-readable.md) — `DOC-TYPE-0105-17`
+
+- [Agent.md (مکمل ایجنت)](Agent.md) — `DOC-TYPE-0105-AGENT`
+
+## چک‌لیست سریع پذیرش
+
+- [ ] قرارداد با امضای دقیق پیاده‌سازی شده.
+- [ ] چرخهٔ عمر کامل.
+- [ ] پوشش تست ≥ ۹۰٪.
+- [ ] مستقل و قابل‌استخراج.

@@ -3,11 +3,15 @@
 > **شناسه:** DOC-ENG-MANIFEST-COORDINATOR-17 · **جزء:** هماهنگ‌کنندهٔ مانیفست (Manifest Coordinator) · **جنبه:** خوانای ماشین
 > **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
 
-این جنبه، خلاصهٔ ساختاریافتهٔ خوانا برای ماشین از جزء ارائه می‌کند. این خلاصه توسط ایجنت‌ها و ابزارهای ممیزی مصرف می‌شود و باید با سایر جنبه‌ها همسو باشد.
+## هدف
 
-## مانیفست ساختاریافتهٔ هماهنگ‌کنندهٔ مانیفست
+مانیفست کامل ساختاریافته و خلاصهٔ خوانای ماشین این موتور را ارائه می‌دهد.
 
-شناسهٔ یکتا: `engine.manifest-coordinator`
+## شناسهٔ یکتا
+
+`engine.manifest-coordinator`
+
+## مانیفست کامل
 
 ```json
 {
@@ -30,3 +34,25 @@
   "swappable": false
 }
 ```
+
+## مدل داده (خلاصه)
+
+| فیلد | مقدار |
+|---|---|
+| id | `engine.manifest-coordinator` |
+| name | Manifest Coordinator |
+| persian_name | هماهنگ‌کنندهٔ مانیفست |
+| contract | `EngineContract` |
+| group | `orchestration` |
+| profile | `shared و full` |
+| survival | `vital` |
+
+## قواعد مصرف ماشین‌خوان
+
+۱. این مانیفست مرجع یکتای شناسایی جزء است.
+۲. وابستگی‌ها از فیلد depends_on حل می‌شوند.
+۳. swappable/min_implementations رفتار جایگزینی را تعیین می‌کند.
+
+## هم‌خوانی با لایهٔ Humanized
+
+این مانیفست باید همواره با فایل‌های جنبه‌ای هم‌خوان باشد؛ هر تغییر رفتاری باید در هر دو لایه ثبت شود.

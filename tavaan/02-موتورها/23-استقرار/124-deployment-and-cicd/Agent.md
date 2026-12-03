@@ -3,20 +3,21 @@
 > **شناسه:** DOC-ENG-DEPLOYMENT-AND-CICD-AGENT · **جزء:** استقرار و CI/CD (Deployment & CI/CD) · **جنبه:** مکمل ایجنت
 > **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
 
-> این فایل، خلاصهٔ خوانا برای ایجنت از ساختار ممیزی استقرار و CI/CD است. برای جزئیات Humanized به فایل‌های جنبه‌ای مراجعه کنید.
+> خلاصهٔ خوانا برای ایجنت از ساختار ممیزی. برای جزئیات به فایل‌های جنبه‌ای مراجعه کنید. ایجنت باید طبق محتوای ثبت‌شده پیاده‌سازی کند، نه طبق تصمیم شخصی.
 
 ## شناسایی
 
 - **جزء:** استقرار و CI/CD (Deployment & CI/CD)
 - **نوع:** موتور
 - **شناسهٔ مانیفست:** `engine.deployment-and-cicd`
-- **پیشوند شناسهٔ DOC:** `DOC-ENG-DEPLOYMENT-AND-CICD-`
-- **قرارداد:** `EngineContract`
-- **گروه:** devops · **لایه:** 2 · **پروفایل:** ['shared', 'full']
+- **پیشوند DOC:** `DOC-ENG-DEPLOYMENT-AND-CICD-`
+- **قرارداد:** `EngineContract` (فضاینام `Engine\DeploymentAndCicdContract`)
+- **گروه/لایه/فاز:** devops / 2 / 1160
+- **پروفایل/بقا:** shared و full / non-vital
 
 ## شناسه‌های جنبه‌ای
 
-`DOC-ENG-DEPLOYMENT-AND-CICD-01`, `DOC-ENG-DEPLOYMENT-AND-CICD-02`, `DOC-ENG-DEPLOYMENT-AND-CICD-03`, `DOC-ENG-DEPLOYMENT-AND-CICD-04`, `DOC-ENG-DEPLOYMENT-AND-CICD-05`, `DOC-ENG-DEPLOYMENT-AND-CICD-06`, `DOC-ENG-DEPLOYMENT-AND-CICD-07`, `DOC-ENG-DEPLOYMENT-AND-CICD-08`, `DOC-ENG-DEPLOYMENT-AND-CICD-09`, `DOC-ENG-DEPLOYMENT-AND-CICD-10`, `DOC-ENG-DEPLOYMENT-AND-CICD-11`, `DOC-ENG-DEPLOYMENT-AND-CICD-12`, `DOC-ENG-DEPLOYMENT-AND-CICD-13`, `DOC-ENG-DEPLOYMENT-AND-CICD-14`, `DOC-ENG-DEPLOYMENT-AND-CICD-15`, `DOC-ENG-DEPLOYMENT-AND-CICD-16`, `DOC-ENG-DEPLOYMENT-AND-CICD-17`، و `DOC-ENG-DEPLOYMENT-AND-CICD-AGENT` (این فایل).
+`DOC-ENG-DEPLOYMENT-AND-CICD-01`, `DOC-ENG-DEPLOYMENT-AND-CICD-02`, `DOC-ENG-DEPLOYMENT-AND-CICD-03`, `DOC-ENG-DEPLOYMENT-AND-CICD-04`, `DOC-ENG-DEPLOYMENT-AND-CICD-05`, `DOC-ENG-DEPLOYMENT-AND-CICD-06`, `DOC-ENG-DEPLOYMENT-AND-CICD-07`, `DOC-ENG-DEPLOYMENT-AND-CICD-08`, `DOC-ENG-DEPLOYMENT-AND-CICD-09`, `DOC-ENG-DEPLOYMENT-AND-CICD-10`, `DOC-ENG-DEPLOYMENT-AND-CICD-11`, `DOC-ENG-DEPLOYMENT-AND-CICD-12`, `DOC-ENG-DEPLOYMENT-AND-CICD-13`, `DOC-ENG-DEPLOYMENT-AND-CICD-14`, `DOC-ENG-DEPLOYMENT-AND-CICD-15`, `DOC-ENG-DEPLOYMENT-AND-CICD-16`, `DOC-ENG-DEPLOYMENT-AND-CICD-17`، و `DOC-ENG-DEPLOYMENT-AND-CICD-AGENT`.
 
 ## وابستگی‌ها
 
@@ -28,9 +29,13 @@ DeploymentException (Stage/Build/Release/Rollback)؛ CicdException (Pipeline/Gat
 
 ## چک‌لیست پذیرش (خلاصه)
 
-چک‌لیست پذیرش: قرارداد EngineContract ✓، مانیفست ✓، استثناهای اختصاصی ✓، تست با پوشش ✓، ارزیابی امنیتی ✓، و مستندات با DOC ID ✓.
+- [ ] قرارداد `EngineContract` پیاده‌سازی شده.
+- [ ] چرخهٔ عمر register/boot/shutdown.
+- [ ] مانیفست `engine.deployment-and-cicd` موجود.
+- [ ] پوشش تست ≥ ۹۰٪.
+- [ ] مستقل و قابل‌استخراج.
 
-## مانیفست ماشین‌خوان
+## مانیفست
 
 ```json
 {
@@ -58,4 +63,9 @@ DeploymentException (Stage/Build/Release/Rollback)؛ CicdException (Pipeline/Gat
 
 ## رفتار انتظاری از ایجنت
 
-هنگام پیاده‌سازی یا ممیزی استقرار و CI/CD، ایجنت باید هر ۱۷ جنبه را به‌ترتیب بررسی کند، خروجی را با شناسهٔ `DOC-ENG-DEPLOYMENT-AND-CICD-XX` برچسب‌گذاری کند، و چک‌لیست پذیرش را پیش از ادغام تأیید کند. این پوشه مستقل است و قابلیت استخراج به مخزن اختصاصی دارد.
+۱. پوشه را به‌ترتیب از README تا ۱۷ بخواند.
+۲. قرارداد رسمی `EngineContract` را با امضای دقیق پیاده‌سازی کند.
+۳. رفتار را طبق جنبهٔ ۰۵ (نه تفسیر شخصی) پیاده کند.
+۴. خطاها را طبق جنبهٔ ۱۱ پیاده کند.
+۵. چک‌لیست جنبهٔ ۱۴ را پیش از ادغام تأیید کند.
+۶. هیچ تصمیم خارج از مستند نگیرد؛ در صورت نقص، ابتدا مستند تکمیل شود.

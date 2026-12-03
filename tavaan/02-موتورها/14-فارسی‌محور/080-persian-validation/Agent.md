@@ -3,20 +3,21 @@
 > **شناسه:** DOC-ENG-PERSIAN-VALIDATION-AGENT · **جزء:** اعتبارسنجی فارسی (Persian Validation) · **جنبه:** مکمل ایجنت
 > **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
 
-> این فایل، خلاصهٔ خوانا برای ایجنت از ساختار ممیزی اعتبارسنجی فارسی است. برای جزئیات Humanized به فایل‌های جنبه‌ای مراجعه کنید.
+> خلاصهٔ خوانا برای ایجنت از ساختار ممیزی. برای جزئیات به فایل‌های جنبه‌ای مراجعه کنید. ایجنت باید طبق محتوای ثبت‌شده پیاده‌سازی کند، نه طبق تصمیم شخصی.
 
 ## شناسایی
 
 - **جزء:** اعتبارسنجی فارسی (Persian Validation)
 - **نوع:** موتور
 - **شناسهٔ مانیفست:** `engine.persian-validation`
-- **پیشوند شناسهٔ DOC:** `DOC-ENG-PERSIAN-VALIDATION-`
-- **قرارداد:** `EngineContract`
-- **گروه:** persian-first · **لایه:** 1 · **پروفایل:** ['shared', 'full']
+- **پیشوند DOC:** `DOC-ENG-PERSIAN-VALIDATION-`
+- **قرارداد:** `EngineContract` (فضاینام `Engine\PersianValidationContract`)
+- **گروه/لایه/فاز:** persian-first / 1 / 830
+- **پروفایل/بقا:** shared و full / vital
 
 ## شناسه‌های جنبه‌ای
 
-`DOC-ENG-PERSIAN-VALIDATION-01`, `DOC-ENG-PERSIAN-VALIDATION-02`, `DOC-ENG-PERSIAN-VALIDATION-03`, `DOC-ENG-PERSIAN-VALIDATION-04`, `DOC-ENG-PERSIAN-VALIDATION-05`, `DOC-ENG-PERSIAN-VALIDATION-06`, `DOC-ENG-PERSIAN-VALIDATION-07`, `DOC-ENG-PERSIAN-VALIDATION-08`, `DOC-ENG-PERSIAN-VALIDATION-09`, `DOC-ENG-PERSIAN-VALIDATION-10`, `DOC-ENG-PERSIAN-VALIDATION-11`, `DOC-ENG-PERSIAN-VALIDATION-12`, `DOC-ENG-PERSIAN-VALIDATION-13`, `DOC-ENG-PERSIAN-VALIDATION-14`, `DOC-ENG-PERSIAN-VALIDATION-15`, `DOC-ENG-PERSIAN-VALIDATION-16`, `DOC-ENG-PERSIAN-VALIDATION-17`، و `DOC-ENG-PERSIAN-VALIDATION-AGENT` (این فایل).
+`DOC-ENG-PERSIAN-VALIDATION-01`, `DOC-ENG-PERSIAN-VALIDATION-02`, `DOC-ENG-PERSIAN-VALIDATION-03`, `DOC-ENG-PERSIAN-VALIDATION-04`, `DOC-ENG-PERSIAN-VALIDATION-05`, `DOC-ENG-PERSIAN-VALIDATION-06`, `DOC-ENG-PERSIAN-VALIDATION-07`, `DOC-ENG-PERSIAN-VALIDATION-08`, `DOC-ENG-PERSIAN-VALIDATION-09`, `DOC-ENG-PERSIAN-VALIDATION-10`, `DOC-ENG-PERSIAN-VALIDATION-11`, `DOC-ENG-PERSIAN-VALIDATION-12`, `DOC-ENG-PERSIAN-VALIDATION-13`, `DOC-ENG-PERSIAN-VALIDATION-14`, `DOC-ENG-PERSIAN-VALIDATION-15`, `DOC-ENG-PERSIAN-VALIDATION-16`, `DOC-ENG-PERSIAN-VALIDATION-17`، و `DOC-ENG-PERSIAN-VALIDATION-AGENT`.
 
 ## وابستگی‌ها
 
@@ -28,9 +29,13 @@ PersianFirstException (Date/Number/Payment/Sms/Post/Validation).
 
 ## چک‌لیست پذیرش (خلاصه)
 
-چک‌لیست پذیرش: قرارداد EngineContract ✓، مانیفست ✓، استثناهای اختصاصی ✓، تست با پوشش ✓، ارزیابی امنیتی ✓، و مستندات با DOC ID ✓.
+- [ ] قرارداد `EngineContract` پیاده‌سازی شده.
+- [ ] چرخهٔ عمر register/boot/shutdown.
+- [ ] مانیفست `engine.persian-validation` موجود.
+- [ ] پوشش تست ≥ ۹۰٪.
+- [ ] مستقل و قابل‌استخراج.
 
-## مانیفست ماشین‌خوان
+## مانیفست
 
 ```json
 {
@@ -55,4 +60,9 @@ PersianFirstException (Date/Number/Payment/Sms/Post/Validation).
 
 ## رفتار انتظاری از ایجنت
 
-هنگام پیاده‌سازی یا ممیزی اعتبارسنجی فارسی، ایجنت باید هر ۱۷ جنبه را به‌ترتیب بررسی کند، خروجی را با شناسهٔ `DOC-ENG-PERSIAN-VALIDATION-XX` برچسب‌گذاری کند، و چک‌لیست پذیرش را پیش از ادغام تأیید کند. این پوشه مستقل است و قابلیت استخراج به مخزن اختصاصی دارد.
+۱. پوشه را به‌ترتیب از README تا ۱۷ بخواند.
+۲. قرارداد رسمی `EngineContract` را با امضای دقیق پیاده‌سازی کند.
+۳. رفتار را طبق جنبهٔ ۰۵ (نه تفسیر شخصی) پیاده کند.
+۴. خطاها را طبق جنبهٔ ۱۱ پیاده کند.
+۵. چک‌لیست جنبهٔ ۱۴ را پیش از ادغام تأیید کند.
+۶. هیچ تصمیم خارج از مستند نگیرد؛ در صورت نقص، ابتدا مستند تکمیل شود.

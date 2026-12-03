@@ -3,20 +3,21 @@
 > **شناسه:** DOC-ENG-TEST-RUNNER-AGENT · **جزء:** اجراکنندهٔ تست (Test Runner) · **جنبه:** مکمل ایجنت
 > **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
 
-> این فایل، خلاصهٔ خوانا برای ایجنت از ساختار ممیزی اجراکنندهٔ تست است. برای جزئیات Humanized به فایل‌های جنبه‌ای مراجعه کنید.
+> خلاصهٔ خوانا برای ایجنت از ساختار ممیزی. برای جزئیات به فایل‌های جنبه‌ای مراجعه کنید. ایجنت باید طبق محتوای ثبت‌شده پیاده‌سازی کند، نه طبق تصمیم شخصی.
 
 ## شناسایی
 
 - **جزء:** اجراکنندهٔ تست (Test Runner)
 - **نوع:** موتور
 - **شناسهٔ مانیفست:** `engine.test-runner`
-- **پیشوند شناسهٔ DOC:** `DOC-ENG-TEST-RUNNER-`
-- **قرارداد:** `EngineContract`
-- **گروه:** testing · **لایه:** 1 · **پروفایل:** ['shared', 'full']
+- **پیشوند DOC:** `DOC-ENG-TEST-RUNNER-`
+- **قرارداد:** `EngineContract` (فضاینام `Engine\TestRunnerContract`)
+- **گروه/لایه/فاز:** testing / 1 / 1000
+- **پروفایل/بقا:** shared و full / non-vital
 
 ## شناسه‌های جنبه‌ای
 
-`DOC-ENG-TEST-RUNNER-01`, `DOC-ENG-TEST-RUNNER-02`, `DOC-ENG-TEST-RUNNER-03`, `DOC-ENG-TEST-RUNNER-04`, `DOC-ENG-TEST-RUNNER-05`, `DOC-ENG-TEST-RUNNER-06`, `DOC-ENG-TEST-RUNNER-07`, `DOC-ENG-TEST-RUNNER-08`, `DOC-ENG-TEST-RUNNER-09`, `DOC-ENG-TEST-RUNNER-10`, `DOC-ENG-TEST-RUNNER-11`, `DOC-ENG-TEST-RUNNER-12`, `DOC-ENG-TEST-RUNNER-13`, `DOC-ENG-TEST-RUNNER-14`, `DOC-ENG-TEST-RUNNER-15`, `DOC-ENG-TEST-RUNNER-16`, `DOC-ENG-TEST-RUNNER-17`، و `DOC-ENG-TEST-RUNNER-AGENT` (این فایل).
+`DOC-ENG-TEST-RUNNER-01`, `DOC-ENG-TEST-RUNNER-02`, `DOC-ENG-TEST-RUNNER-03`, `DOC-ENG-TEST-RUNNER-04`, `DOC-ENG-TEST-RUNNER-05`, `DOC-ENG-TEST-RUNNER-06`, `DOC-ENG-TEST-RUNNER-07`, `DOC-ENG-TEST-RUNNER-08`, `DOC-ENG-TEST-RUNNER-09`, `DOC-ENG-TEST-RUNNER-10`, `DOC-ENG-TEST-RUNNER-11`, `DOC-ENG-TEST-RUNNER-12`, `DOC-ENG-TEST-RUNNER-13`, `DOC-ENG-TEST-RUNNER-14`, `DOC-ENG-TEST-RUNNER-15`, `DOC-ENG-TEST-RUNNER-16`, `DOC-ENG-TEST-RUNNER-17`، و `DOC-ENG-TEST-RUNNER-AGENT`.
 
 ## وابستگی‌ها
 
@@ -28,9 +29,13 @@ TestException (Runner/Assertion/Mock/Fixture).
 
 ## چک‌لیست پذیرش (خلاصه)
 
-چک‌لیست پذیرش: قرارداد EngineContract ✓، مانیفست ✓، استثناهای اختصاصی ✓، تست با پوشش ✓، ارزیابی امنیتی ✓، و مستندات با DOC ID ✓.
+- [ ] قرارداد `EngineContract` پیاده‌سازی شده.
+- [ ] چرخهٔ عمر register/boot/shutdown.
+- [ ] مانیفست `engine.test-runner` موجود.
+- [ ] پوشش تست ≥ ۹۰٪.
+- [ ] مستقل و قابل‌استخراج.
 
-## مانیفست ماشین‌خوان
+## مانیفست
 
 ```json
 {
@@ -53,4 +58,9 @@ TestException (Runner/Assertion/Mock/Fixture).
 
 ## رفتار انتظاری از ایجنت
 
-هنگام پیاده‌سازی یا ممیزی اجراکنندهٔ تست، ایجنت باید هر ۱۷ جنبه را به‌ترتیب بررسی کند، خروجی را با شناسهٔ `DOC-ENG-TEST-RUNNER-XX` برچسب‌گذاری کند، و چک‌لیست پذیرش را پیش از ادغام تأیید کند. این پوشه مستقل است و قابلیت استخراج به مخزن اختصاصی دارد.
+۱. پوشه را به‌ترتیب از README تا ۱۷ بخواند.
+۲. قرارداد رسمی `EngineContract` را با امضای دقیق پیاده‌سازی کند.
+۳. رفتار را طبق جنبهٔ ۰۵ (نه تفسیر شخصی) پیاده کند.
+۴. خطاها را طبق جنبهٔ ۱۱ پیاده کند.
+۵. چک‌لیست جنبهٔ ۱۴ را پیش از ادغام تأیید کند.
+۶. هیچ تصمیم خارج از مستند نگیرد؛ در صورت نقص، ابتدا مستند تکمیل شود.

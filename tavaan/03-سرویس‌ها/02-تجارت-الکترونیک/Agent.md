@@ -3,20 +3,21 @@
 > **شناسه:** DOC-SRV-E-COMMERCE-AGENT · **جزء:** سرویس تجارت الکترونیک (E-commerce Service) · **جنبه:** مکمل ایجنت
 > **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
 
-> این فایل، خلاصهٔ خوانا برای ایجنت از ساختار ممیزی سرویس تجارت الکترونیک است. برای جزئیات Humanized به فایل‌های جنبه‌ای مراجعه کنید.
+> خلاصهٔ خوانا برای ایجنت از ساختار ممیزی. برای جزئیات به فایل‌های جنبه‌ای مراجعه کنید. ایجنت باید طبق محتوای ثبت‌شده پیاده‌سازی کند، نه طبق تصمیم شخصی.
 
 ## شناسایی
 
 - **جزء:** سرویس تجارت الکترونیک (E-commerce Service)
 - **نوع:** سرویس
 - **شناسهٔ مانیفست:** `service.e-commerce`
-- **پیشوند شناسهٔ DOC:** `DOC-SRV-E-COMMERCE-`
-- **قرارداد:** `ECommerceContract`
-- **گروه:** commerce · **لایه:**  · **پروفایل:** ['shared', 'full']
+- **پیشوند DOC:** `DOC-SRV-E-COMMERCE-`
+- **قرارداد:** `ECommerceContract` (فضاینام `Service\ECommerceContract`)
+- **گروه/لایه/فاز:** commerce /  / 
+- **پروفایل/بقا:** shared و full / غیرحیاتی
 
 ## شناسه‌های جنبه‌ای
 
-`DOC-SRV-E-COMMERCE-01`, `DOC-SRV-E-COMMERCE-02`, `DOC-SRV-E-COMMERCE-03`, `DOC-SRV-E-COMMERCE-04`, `DOC-SRV-E-COMMERCE-05`, `DOC-SRV-E-COMMERCE-06`, `DOC-SRV-E-COMMERCE-07`, `DOC-SRV-E-COMMERCE-08`, `DOC-SRV-E-COMMERCE-09`, `DOC-SRV-E-COMMERCE-10`, `DOC-SRV-E-COMMERCE-11`, `DOC-SRV-E-COMMERCE-12`, `DOC-SRV-E-COMMERCE-13`, `DOC-SRV-E-COMMERCE-14`, `DOC-SRV-E-COMMERCE-15`, `DOC-SRV-E-COMMERCE-16`, `DOC-SRV-E-COMMERCE-17`، و `DOC-SRV-E-COMMERCE-AGENT` (این فایل).
+`DOC-SRV-E-COMMERCE-01`, `DOC-SRV-E-COMMERCE-02`, `DOC-SRV-E-COMMERCE-03`, `DOC-SRV-E-COMMERCE-04`, `DOC-SRV-E-COMMERCE-05`, `DOC-SRV-E-COMMERCE-06`, `DOC-SRV-E-COMMERCE-07`, `DOC-SRV-E-COMMERCE-08`, `DOC-SRV-E-COMMERCE-09`, `DOC-SRV-E-COMMERCE-10`, `DOC-SRV-E-COMMERCE-11`, `DOC-SRV-E-COMMERCE-12`, `DOC-SRV-E-COMMERCE-13`, `DOC-SRV-E-COMMERCE-14`, `DOC-SRV-E-COMMERCE-15`, `DOC-SRV-E-COMMERCE-16`, `DOC-SRV-E-COMMERCE-17`، و `DOC-SRV-E-COMMERCE-AGENT`.
 
 ## وابستگی‌ها
 
@@ -28,9 +29,13 @@ Persian Payment(81)، Repository(18)، ORM Core(105)، Session(31)، Audit(30)
 
 ## چک‌لیست پذیرش (خلاصه)
 
-چک‌لیست پذیرش: قرارداد ECommerceContract ✓، مانیفست ✓، استثناهای اختصاصی ✓، تست با پوشش ✓، ارزیابی امنیتی ✓، و مستندات با DOC ID ✓.
+- [ ] قرارداد `ECommerceContract` پیاده‌سازی شده.
+- [ ] چرخهٔ عمر register/boot/shutdown.
+- [ ] مانیفست `service.e-commerce` موجود.
+- [ ] پوشش تست ≥ ۹۰٪.
+- [ ] مستقل و قابل‌استخراج.
 
-## مانیفست ماشین‌خوان
+## مانیفست
 
 ```json
 {
@@ -57,4 +62,9 @@ Persian Payment(81)، Repository(18)، ORM Core(105)، Session(31)، Audit(30)
 
 ## رفتار انتظاری از ایجنت
 
-هنگام پیاده‌سازی یا ممیزی سرویس تجارت الکترونیک، ایجنت باید هر ۱۷ جنبه را به‌ترتیب بررسی کند، خروجی را با شناسهٔ `DOC-SRV-E-COMMERCE-XX` برچسب‌گذاری کند، و چک‌لیست پذیرش را پیش از ادغام تأیید کند. این پوشه مستقل است و قابلیت استخراج به مخزن اختصاصی دارد.
+۱. پوشه را به‌ترتیب از README تا ۱۷ بخواند.
+۲. قرارداد رسمی `ECommerceContract` را با امضای دقیق پیاده‌سازی کند.
+۳. رفتار را طبق جنبهٔ ۰۵ (نه تفسیر شخصی) پیاده کند.
+۴. خطاها را طبق جنبهٔ ۱۱ پیاده کند.
+۵. چک‌لیست جنبهٔ ۱۴ را پیش از ادغام تأیید کند.
+۶. هیچ تصمیم خارج از مستند نگیرد؛ در صورت نقص، ابتدا مستند تکمیل شود.

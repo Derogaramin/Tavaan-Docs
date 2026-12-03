@@ -3,20 +3,21 @@
 > **شناسه:** DOC-SRV-MEDIA-LIBRARY-AGENT · **جزء:** سرویس کتابخانهٔ رسانه (Media Library Service) · **جنبه:** مکمل ایجنت
 > **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
 
-> این فایل، خلاصهٔ خوانا برای ایجنت از ساختار ممیزی سرویس کتابخانهٔ رسانه است. برای جزئیات Humanized به فایل‌های جنبه‌ای مراجعه کنید.
+> خلاصهٔ خوانا برای ایجنت از ساختار ممیزی. برای جزئیات به فایل‌های جنبه‌ای مراجعه کنید. ایجنت باید طبق محتوای ثبت‌شده پیاده‌سازی کند، نه طبق تصمیم شخصی.
 
 ## شناسایی
 
 - **جزء:** سرویس کتابخانهٔ رسانه (Media Library Service)
 - **نوع:** سرویس
 - **شناسهٔ مانیفست:** `service.media-library`
-- **پیشوند شناسهٔ DOC:** `DOC-SRV-MEDIA-LIBRARY-`
-- **قرارداد:** `MediaLibraryContract`
-- **گروه:** io · **لایه:**  · **پروفایل:** ['shared', 'full']
+- **پیشوند DOC:** `DOC-SRV-MEDIA-LIBRARY-`
+- **قرارداد:** `MediaLibraryContract` (فضاینام `Service\MediaLibraryContract`)
+- **گروه/لایه/فاز:** io /  / 
+- **پروفایل/بقا:** shared و full / غیرحیاتی
 
 ## شناسه‌های جنبه‌ای
 
-`DOC-SRV-MEDIA-LIBRARY-01`, `DOC-SRV-MEDIA-LIBRARY-02`, `DOC-SRV-MEDIA-LIBRARY-03`, `DOC-SRV-MEDIA-LIBRARY-04`, `DOC-SRV-MEDIA-LIBRARY-05`, `DOC-SRV-MEDIA-LIBRARY-06`, `DOC-SRV-MEDIA-LIBRARY-07`, `DOC-SRV-MEDIA-LIBRARY-08`, `DOC-SRV-MEDIA-LIBRARY-09`, `DOC-SRV-MEDIA-LIBRARY-10`, `DOC-SRV-MEDIA-LIBRARY-11`, `DOC-SRV-MEDIA-LIBRARY-12`, `DOC-SRV-MEDIA-LIBRARY-13`, `DOC-SRV-MEDIA-LIBRARY-14`, `DOC-SRV-MEDIA-LIBRARY-15`, `DOC-SRV-MEDIA-LIBRARY-16`, `DOC-SRV-MEDIA-LIBRARY-17`، و `DOC-SRV-MEDIA-LIBRARY-AGENT` (این فایل).
+`DOC-SRV-MEDIA-LIBRARY-01`, `DOC-SRV-MEDIA-LIBRARY-02`, `DOC-SRV-MEDIA-LIBRARY-03`, `DOC-SRV-MEDIA-LIBRARY-04`, `DOC-SRV-MEDIA-LIBRARY-05`, `DOC-SRV-MEDIA-LIBRARY-06`, `DOC-SRV-MEDIA-LIBRARY-07`, `DOC-SRV-MEDIA-LIBRARY-08`, `DOC-SRV-MEDIA-LIBRARY-09`, `DOC-SRV-MEDIA-LIBRARY-10`, `DOC-SRV-MEDIA-LIBRARY-11`, `DOC-SRV-MEDIA-LIBRARY-12`, `DOC-SRV-MEDIA-LIBRARY-13`, `DOC-SRV-MEDIA-LIBRARY-14`, `DOC-SRV-MEDIA-LIBRARY-15`, `DOC-SRV-MEDIA-LIBRARY-16`, `DOC-SRV-MEDIA-LIBRARY-17`، و `DOC-SRV-MEDIA-LIBRARY-AGENT`.
 
 ## وابستگی‌ها
 
@@ -28,9 +29,13 @@ Image(11)، Upload(12)، Asset(44)
 
 ## چک‌لیست پذیرش (خلاصه)
 
-چک‌لیست پذیرش: قرارداد MediaLibraryContract ✓، مانیفست ✓، استثناهای اختصاصی ✓، تست با پوشش ✓، ارزیابی امنیتی ✓، و مستندات با DOC ID ✓.
+- [ ] قرارداد `MediaLibraryContract` پیاده‌سازی شده.
+- [ ] چرخهٔ عمر register/boot/shutdown.
+- [ ] مانیفست `service.media-library` موجود.
+- [ ] پوشش تست ≥ ۹۰٪.
+- [ ] مستقل و قابل‌استخراج.
 
-## مانیفست ماشین‌خوان
+## مانیفست
 
 ```json
 {
@@ -55,4 +60,9 @@ Image(11)، Upload(12)، Asset(44)
 
 ## رفتار انتظاری از ایجنت
 
-هنگام پیاده‌سازی یا ممیزی سرویس کتابخانهٔ رسانه، ایجنت باید هر ۱۷ جنبه را به‌ترتیب بررسی کند، خروجی را با شناسهٔ `DOC-SRV-MEDIA-LIBRARY-XX` برچسب‌گذاری کند، و چک‌لیست پذیرش را پیش از ادغام تأیید کند. این پوشه مستقل است و قابلیت استخراج به مخزن اختصاصی دارد.
+۱. پوشه را به‌ترتیب از README تا ۱۷ بخواند.
+۲. قرارداد رسمی `MediaLibraryContract` را با امضای دقیق پیاده‌سازی کند.
+۳. رفتار را طبق جنبهٔ ۰۵ (نه تفسیر شخصی) پیاده کند.
+۴. خطاها را طبق جنبهٔ ۱۱ پیاده کند.
+۵. چک‌لیست جنبهٔ ۱۴ را پیش از ادغام تأیید کند.
+۶. هیچ تصمیم خارج از مستند نگیرد؛ در صورت نقص، ابتدا مستند تکمیل شود.

@@ -3,20 +3,21 @@
 > **شناسه:** DOC-ENG-LOGGER-AGENT · **جزء:** ثبت‌گر (Logger) · **جنبه:** مکمل ایجنت
 > **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
 
-> این فایل، خلاصهٔ خوانا برای ایجنت از ساختار ممیزی ثبت‌گر است. برای جزئیات Humanized به فایل‌های جنبه‌ای مراجعه کنید.
+> خلاصهٔ خوانا برای ایجنت از ساختار ممیزی. برای جزئیات به فایل‌های جنبه‌ای مراجعه کنید. ایجنت باید طبق محتوای ثبت‌شده پیاده‌سازی کند، نه طبق تصمیم شخصی.
 
 ## شناسایی
 
 - **جزء:** ثبت‌گر (Logger)
 - **نوع:** موتور
 - **شناسهٔ مانیفست:** `engine.logger`
-- **پیشوند شناسهٔ DOC:** `DOC-ENG-LOGGER-`
-- **قرارداد:** `EngineContract`
-- **گروه:** observability · **لایه:** 1 · **پروفایل:** ['shared', 'full']
+- **پیشوند DOC:** `DOC-ENG-LOGGER-`
+- **قرارداد:** `EngineContract` (فضاینام `Engine\LoggerContract`)
+- **گروه/لایه/فاز:** observability / 1 / 450
+- **پروفایل/بقا:** shared و full / vital
 
 ## شناسه‌های جنبه‌ای
 
-`DOC-ENG-LOGGER-01`, `DOC-ENG-LOGGER-02`, `DOC-ENG-LOGGER-03`, `DOC-ENG-LOGGER-04`, `DOC-ENG-LOGGER-05`, `DOC-ENG-LOGGER-06`, `DOC-ENG-LOGGER-07`, `DOC-ENG-LOGGER-08`, `DOC-ENG-LOGGER-09`, `DOC-ENG-LOGGER-10`, `DOC-ENG-LOGGER-11`, `DOC-ENG-LOGGER-12`, `DOC-ENG-LOGGER-13`, `DOC-ENG-LOGGER-14`, `DOC-ENG-LOGGER-15`, `DOC-ENG-LOGGER-16`, `DOC-ENG-LOGGER-17`، و `DOC-ENG-LOGGER-AGENT` (این فایل).
+`DOC-ENG-LOGGER-01`, `DOC-ENG-LOGGER-02`, `DOC-ENG-LOGGER-03`, `DOC-ENG-LOGGER-04`, `DOC-ENG-LOGGER-05`, `DOC-ENG-LOGGER-06`, `DOC-ENG-LOGGER-07`, `DOC-ENG-LOGGER-08`, `DOC-ENG-LOGGER-09`, `DOC-ENG-LOGGER-10`, `DOC-ENG-LOGGER-11`, `DOC-ENG-LOGGER-12`, `DOC-ENG-LOGGER-13`, `DOC-ENG-LOGGER-14`, `DOC-ENG-LOGGER-15`, `DOC-ENG-LOGGER-16`, `DOC-ENG-LOGGER-17`، و `DOC-ENG-LOGGER-AGENT`.
 
 ## وابستگی‌ها
 
@@ -28,9 +29,13 @@ InfrastructureException (Logger/Cache/Queue) زمانی که خود زیرساخ
 
 ## چک‌لیست پذیرش (خلاصه)
 
-چک‌لیست پذیرش: قرارداد EngineContract ✓، مانیفست ✓، استثناهای اختصاصی ✓، تست با پوشش ✓، ارزیابی امنیتی ✓، و مستندات با DOC ID ✓.
+- [ ] قرارداد `EngineContract` پیاده‌سازی شده.
+- [ ] چرخهٔ عمر register/boot/shutdown.
+- [ ] مانیفست `engine.logger` موجود.
+- [ ] پوشش تست ≥ ۹۰٪.
+- [ ] مستقل و قابل‌استخراج.
 
-## مانیفست ماشین‌خوان
+## مانیفست
 
 ```json
 {
@@ -55,4 +60,9 @@ InfrastructureException (Logger/Cache/Queue) زمانی که خود زیرساخ
 
 ## رفتار انتظاری از ایجنت
 
-هنگام پیاده‌سازی یا ممیزی ثبت‌گر، ایجنت باید هر ۱۷ جنبه را به‌ترتیب بررسی کند، خروجی را با شناسهٔ `DOC-ENG-LOGGER-XX` برچسب‌گذاری کند، و چک‌لیست پذیرش را پیش از ادغام تأیید کند. این پوشه مستقل است و قابلیت استخراج به مخزن اختصاصی دارد.
+۱. پوشه را به‌ترتیب از README تا ۱۷ بخواند.
+۲. قرارداد رسمی `EngineContract` را با امضای دقیق پیاده‌سازی کند.
+۳. رفتار را طبق جنبهٔ ۰۵ (نه تفسیر شخصی) پیاده کند.
+۴. خطاها را طبق جنبهٔ ۱۱ پیاده کند.
+۵. چک‌لیست جنبهٔ ۱۴ را پیش از ادغام تأیید کند.
+۶. هیچ تصمیم خارج از مستند نگیرد؛ در صورت نقص، ابتدا مستند تکمیل شود.

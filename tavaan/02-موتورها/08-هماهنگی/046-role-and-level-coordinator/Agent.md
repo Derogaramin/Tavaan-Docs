@@ -3,20 +3,21 @@
 > **شناسه:** DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-AGENT · **جزء:** هماهنگ‌کنندهٔ نقش و سطح (Role & Level Coordinator) · **جنبه:** مکمل ایجنت
 > **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
 
-> این فایل، خلاصهٔ خوانا برای ایجنت از ساختار ممیزی هماهنگ‌کنندهٔ نقش و سطح است. برای جزئیات Humanized به فایل‌های جنبه‌ای مراجعه کنید.
+> خلاصهٔ خوانا برای ایجنت از ساختار ممیزی. برای جزئیات به فایل‌های جنبه‌ای مراجعه کنید. ایجنت باید طبق محتوای ثبت‌شده پیاده‌سازی کند، نه طبق تصمیم شخصی.
 
 ## شناسایی
 
 - **جزء:** هماهنگ‌کنندهٔ نقش و سطح (Role & Level Coordinator)
 - **نوع:** موتور
 - **شناسهٔ مانیفست:** `engine.role-and-level-coordinator`
-- **پیشوند شناسهٔ DOC:** `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-`
-- **قرارداد:** `EngineContract`
-- **گروه:** orchestration · **لایه:** 3 · **پروفایل:** ['shared', 'full']
+- **پیشوند DOC:** `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-`
+- **قرارداد:** `EngineContract` (فضاینام `Engine\RoleAndLevelCoordinatorContract`)
+- **گروه/لایه/فاز:** orchestration / 3 / 910
+- **پروفایل/بقا:** shared و full / vital
 
 ## شناسه‌های جنبه‌ای
 
-`DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-01`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-02`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-03`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-04`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-05`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-06`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-07`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-08`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-09`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-10`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-11`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-12`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-13`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-14`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-15`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-16`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-17`، و `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-AGENT` (این فایل).
+`DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-01`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-02`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-03`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-04`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-05`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-06`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-07`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-08`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-09`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-10`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-11`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-12`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-13`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-14`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-15`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-16`, `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-17`، و `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-AGENT`.
 
 ## وابستگی‌ها
 
@@ -28,9 +29,13 @@ CoordinatorException (Architecture/RoleLevel/Event/Service/Manifest/Resource/Run
 
 ## چک‌لیست پذیرش (خلاصه)
 
-چک‌لیست پذیرش: قرارداد EngineContract ✓، مانیفست ✓، استثناهای اختصاصی ✓، تست با پوشش ✓، ارزیابی امنیتی ✓، و مستندات با DOC ID ✓.
+- [ ] قرارداد `EngineContract` پیاده‌سازی شده.
+- [ ] چرخهٔ عمر register/boot/shutdown.
+- [ ] مانیفست `engine.role-and-level-coordinator` موجود.
+- [ ] پوشش تست ≥ ۹۰٪.
+- [ ] مستقل و قابل‌استخراج.
 
-## مانیفست ماشین‌خوان
+## مانیفست
 
 ```json
 {
@@ -56,4 +61,9 @@ CoordinatorException (Architecture/RoleLevel/Event/Service/Manifest/Resource/Run
 
 ## رفتار انتظاری از ایجنت
 
-هنگام پیاده‌سازی یا ممیزی هماهنگ‌کنندهٔ نقش و سطح، ایجنت باید هر ۱۷ جنبه را به‌ترتیب بررسی کند، خروجی را با شناسهٔ `DOC-ENG-ROLE-AND-LEVEL-COORDINATOR-XX` برچسب‌گذاری کند، و چک‌لیست پذیرش را پیش از ادغام تأیید کند. این پوشه مستقل است و قابلیت استخراج به مخزن اختصاصی دارد.
+۱. پوشه را به‌ترتیب از README تا ۱۷ بخواند.
+۲. قرارداد رسمی `EngineContract` را با امضای دقیق پیاده‌سازی کند.
+۳. رفتار را طبق جنبهٔ ۰۵ (نه تفسیر شخصی) پیاده کند.
+۴. خطاها را طبق جنبهٔ ۱۱ پیاده کند.
+۵. چک‌لیست جنبهٔ ۱۴ را پیش از ادغام تأیید کند.
+۶. هیچ تصمیم خارج از مستند نگیرد؛ در صورت نقص، ابتدا مستند تکمیل شود.

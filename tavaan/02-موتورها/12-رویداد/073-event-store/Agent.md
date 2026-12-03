@@ -3,20 +3,21 @@
 > **شناسه:** DOC-ENG-EVENT-STORE-AGENT · **جزء:** ذخیرهٔ رویداد (Event Store) · **جنبه:** مکمل ایجنت
 > **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
 
-> این فایل، خلاصهٔ خوانا برای ایجنت از ساختار ممیزی ذخیرهٔ رویداد است. برای جزئیات Humanized به فایل‌های جنبه‌ای مراجعه کنید.
+> خلاصهٔ خوانا برای ایجنت از ساختار ممیزی. برای جزئیات به فایل‌های جنبه‌ای مراجعه کنید. ایجنت باید طبق محتوای ثبت‌شده پیاده‌سازی کند، نه طبق تصمیم شخصی.
 
 ## شناسایی
 
 - **جزء:** ذخیرهٔ رویداد (Event Store)
 - **نوع:** موتور
 - **شناسهٔ مانیفست:** `engine.event-store`
-- **پیشوند شناسهٔ DOC:** `DOC-ENG-EVENT-STORE-`
-- **قرارداد:** `EngineContract`
-- **گروه:** event · **لایه:** 2 · **پروفایل:** ['shared', 'full']
+- **پیشوند DOC:** `DOC-ENG-EVENT-STORE-`
+- **قرارداد:** `EngineContract` (فضاینام `Engine\EventStoreContract`)
+- **گروه/لایه/فاز:** event / 2 / 720
+- **پروفایل/بقا:** shared و full / non-vital
 
 ## شناسه‌های جنبه‌ای
 
-`DOC-ENG-EVENT-STORE-01`, `DOC-ENG-EVENT-STORE-02`, `DOC-ENG-EVENT-STORE-03`, `DOC-ENG-EVENT-STORE-04`, `DOC-ENG-EVENT-STORE-05`, `DOC-ENG-EVENT-STORE-06`, `DOC-ENG-EVENT-STORE-07`, `DOC-ENG-EVENT-STORE-08`, `DOC-ENG-EVENT-STORE-09`, `DOC-ENG-EVENT-STORE-10`, `DOC-ENG-EVENT-STORE-11`, `DOC-ENG-EVENT-STORE-12`, `DOC-ENG-EVENT-STORE-13`, `DOC-ENG-EVENT-STORE-14`, `DOC-ENG-EVENT-STORE-15`, `DOC-ENG-EVENT-STORE-16`, `DOC-ENG-EVENT-STORE-17`، و `DOC-ENG-EVENT-STORE-AGENT` (این فایل).
+`DOC-ENG-EVENT-STORE-01`, `DOC-ENG-EVENT-STORE-02`, `DOC-ENG-EVENT-STORE-03`, `DOC-ENG-EVENT-STORE-04`, `DOC-ENG-EVENT-STORE-05`, `DOC-ENG-EVENT-STORE-06`, `DOC-ENG-EVENT-STORE-07`, `DOC-ENG-EVENT-STORE-08`, `DOC-ENG-EVENT-STORE-09`, `DOC-ENG-EVENT-STORE-10`, `DOC-ENG-EVENT-STORE-11`, `DOC-ENG-EVENT-STORE-12`, `DOC-ENG-EVENT-STORE-13`, `DOC-ENG-EVENT-STORE-14`, `DOC-ENG-EVENT-STORE-15`, `DOC-ENG-EVENT-STORE-16`, `DOC-ENG-EVENT-STORE-17`، و `DOC-ENG-EVENT-STORE-AGENT`.
 
 ## وابستگی‌ها
 
@@ -28,9 +29,13 @@ EventException (Publish/Subscribe/Schema/Dispatch).
 
 ## چک‌لیست پذیرش (خلاصه)
 
-چک‌لیست پذیرش: قرارداد EngineContract ✓، مانیفست ✓، استثناهای اختصاصی ✓، تست با پوشش ✓، ارزیابی امنیتی ✓، و مستندات با DOC ID ✓.
+- [ ] قرارداد `EngineContract` پیاده‌سازی شده.
+- [ ] چرخهٔ عمر register/boot/shutdown.
+- [ ] مانیفست `engine.event-store` موجود.
+- [ ] پوشش تست ≥ ۹۰٪.
+- [ ] مستقل و قابل‌استخراج.
 
-## مانیفست ماشین‌خوان
+## مانیفست
 
 ```json
 {
@@ -56,4 +61,9 @@ EventException (Publish/Subscribe/Schema/Dispatch).
 
 ## رفتار انتظاری از ایجنت
 
-هنگام پیاده‌سازی یا ممیزی ذخیرهٔ رویداد، ایجنت باید هر ۱۷ جنبه را به‌ترتیب بررسی کند، خروجی را با شناسهٔ `DOC-ENG-EVENT-STORE-XX` برچسب‌گذاری کند، و چک‌لیست پذیرش را پیش از ادغام تأیید کند. این پوشه مستقل است و قابلیت استخراج به مخزن اختصاصی دارد.
+۱. پوشه را به‌ترتیب از README تا ۱۷ بخواند.
+۲. قرارداد رسمی `EngineContract` را با امضای دقیق پیاده‌سازی کند.
+۳. رفتار را طبق جنبهٔ ۰۵ (نه تفسیر شخصی) پیاده کند.
+۴. خطاها را طبق جنبهٔ ۱۱ پیاده کند.
+۵. چک‌لیست جنبهٔ ۱۴ را پیش از ادغام تأیید کند.
+۶. هیچ تصمیم خارج از مستند نگیرد؛ در صورت نقص، ابتدا مستند تکمیل شود.

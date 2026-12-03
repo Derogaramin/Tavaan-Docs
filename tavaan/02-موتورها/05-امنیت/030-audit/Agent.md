@@ -3,20 +3,21 @@
 > **شناسه:** DOC-ENG-AUDIT-AGENT · **جزء:** ممیزی (Audit) · **جنبه:** مکمل ایجنت
 > **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
 
-> این فایل، خلاصهٔ خوانا برای ایجنت از ساختار ممیزی ممیزی است. برای جزئیات Humanized به فایل‌های جنبه‌ای مراجعه کنید.
+> خلاصهٔ خوانا برای ایجنت از ساختار ممیزی. برای جزئیات به فایل‌های جنبه‌ای مراجعه کنید. ایجنت باید طبق محتوای ثبت‌شده پیاده‌سازی کند، نه طبق تصمیم شخصی.
 
 ## شناسایی
 
 - **جزء:** ممیزی (Audit)
 - **نوع:** موتور
 - **شناسهٔ مانیفست:** `engine.audit`
-- **پیشوند شناسهٔ DOC:** `DOC-ENG-AUDIT-`
-- **قرارداد:** `EngineContract`
-- **گروه:** security · **لایه:** 2 · **پروفایل:** ['shared', 'full']
+- **پیشوند DOC:** `DOC-ENG-AUDIT-`
+- **قرارداد:** `EngineContract` (فضاینام `Engine\AuditContract`)
+- **گروه/لایه/فاز:** security / 2 / 390
+- **پروفایل/بقا:** shared و full / non-vital
 
 ## شناسه‌های جنبه‌ای
 
-`DOC-ENG-AUDIT-01`, `DOC-ENG-AUDIT-02`, `DOC-ENG-AUDIT-03`, `DOC-ENG-AUDIT-04`, `DOC-ENG-AUDIT-05`, `DOC-ENG-AUDIT-06`, `DOC-ENG-AUDIT-07`, `DOC-ENG-AUDIT-08`, `DOC-ENG-AUDIT-09`, `DOC-ENG-AUDIT-10`, `DOC-ENG-AUDIT-11`, `DOC-ENG-AUDIT-12`, `DOC-ENG-AUDIT-13`, `DOC-ENG-AUDIT-14`, `DOC-ENG-AUDIT-15`, `DOC-ENG-AUDIT-16`, `DOC-ENG-AUDIT-17`، و `DOC-ENG-AUDIT-AGENT` (این فایل).
+`DOC-ENG-AUDIT-01`, `DOC-ENG-AUDIT-02`, `DOC-ENG-AUDIT-03`, `DOC-ENG-AUDIT-04`, `DOC-ENG-AUDIT-05`, `DOC-ENG-AUDIT-06`, `DOC-ENG-AUDIT-07`, `DOC-ENG-AUDIT-08`, `DOC-ENG-AUDIT-09`, `DOC-ENG-AUDIT-10`, `DOC-ENG-AUDIT-11`, `DOC-ENG-AUDIT-12`, `DOC-ENG-AUDIT-13`, `DOC-ENG-AUDIT-14`, `DOC-ENG-AUDIT-15`, `DOC-ENG-AUDIT-16`, `DOC-ENG-AUDIT-17`، و `DOC-ENG-AUDIT-AGENT`.
 
 ## وابستگی‌ها
 
@@ -28,9 +29,13 @@ AccessException (Authentication/Authorization/CSRF/RateLimit)؛ SecurityExceptio
 
 ## چک‌لیست پذیرش (خلاصه)
 
-چک‌لیست پذیرش: قرارداد EngineContract ✓، مانیفست ✓، استثناهای اختصاصی ✓، تست با پوشش ✓، ارزیابی امنیتی ✓، و مستندات با DOC ID ✓.
+- [ ] قرارداد `EngineContract` پیاده‌سازی شده.
+- [ ] چرخهٔ عمر register/boot/shutdown.
+- [ ] مانیفست `engine.audit` موجود.
+- [ ] پوشش تست ≥ ۹۰٪.
+- [ ] مستقل و قابل‌استخراج.
 
-## مانیفست ماشین‌خوان
+## مانیفست
 
 ```json
 {
@@ -55,4 +60,9 @@ AccessException (Authentication/Authorization/CSRF/RateLimit)؛ SecurityExceptio
 
 ## رفتار انتظاری از ایجنت
 
-هنگام پیاده‌سازی یا ممیزی ممیزی، ایجنت باید هر ۱۷ جنبه را به‌ترتیب بررسی کند، خروجی را با شناسهٔ `DOC-ENG-AUDIT-XX` برچسب‌گذاری کند، و چک‌لیست پذیرش را پیش از ادغام تأیید کند. این پوشه مستقل است و قابلیت استخراج به مخزن اختصاصی دارد.
+۱. پوشه را به‌ترتیب از README تا ۱۷ بخواند.
+۲. قرارداد رسمی `EngineContract` را با امضای دقیق پیاده‌سازی کند.
+۳. رفتار را طبق جنبهٔ ۰۵ (نه تفسیر شخصی) پیاده کند.
+۴. خطاها را طبق جنبهٔ ۱۱ پیاده کند.
+۵. چک‌لیست جنبهٔ ۱۴ را پیش از ادغام تأیید کند.
+۶. هیچ تصمیم خارج از مستند نگیرد؛ در صورت نقص، ابتدا مستند تکمیل شود.

@@ -3,20 +3,21 @@
 > **شناسه:** DOC-SRV-CONTENT-MANAGEMENT-AGENT · **جزء:** سرویس مدیریت محتوا (Content Management Service) · **جنبه:** مکمل ایجنت
 > **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
 
-> این فایل، خلاصهٔ خوانا برای ایجنت از ساختار ممیزی سرویس مدیریت محتوا است. برای جزئیات Humanized به فایل‌های جنبه‌ای مراجعه کنید.
+> خلاصهٔ خوانا برای ایجنت از ساختار ممیزی. برای جزئیات به فایل‌های جنبه‌ای مراجعه کنید. ایجنت باید طبق محتوای ثبت‌شده پیاده‌سازی کند، نه طبق تصمیم شخصی.
 
 ## شناسایی
 
 - **جزء:** سرویس مدیریت محتوا (Content Management Service)
 - **نوع:** سرویس
 - **شناسهٔ مانیفست:** `service.content-management`
-- **پیشوند شناسهٔ DOC:** `DOC-SRV-CONTENT-MANAGEMENT-`
-- **قرارداد:** `ContentManagementContract`
-- **گروه:** content · **لایه:**  · **پروفایل:** ['shared', 'full']
+- **پیشوند DOC:** `DOC-SRV-CONTENT-MANAGEMENT-`
+- **قرارداد:** `ContentManagementContract` (فضاینام `Service\ContentManagementContract`)
+- **گروه/لایه/فاز:** content /  / 
+- **پروفایل/بقا:** shared و full / غیرحیاتی
 
 ## شناسه‌های جنبه‌ای
 
-`DOC-SRV-CONTENT-MANAGEMENT-01`, `DOC-SRV-CONTENT-MANAGEMENT-02`, `DOC-SRV-CONTENT-MANAGEMENT-03`, `DOC-SRV-CONTENT-MANAGEMENT-04`, `DOC-SRV-CONTENT-MANAGEMENT-05`, `DOC-SRV-CONTENT-MANAGEMENT-06`, `DOC-SRV-CONTENT-MANAGEMENT-07`, `DOC-SRV-CONTENT-MANAGEMENT-08`, `DOC-SRV-CONTENT-MANAGEMENT-09`, `DOC-SRV-CONTENT-MANAGEMENT-10`, `DOC-SRV-CONTENT-MANAGEMENT-11`, `DOC-SRV-CONTENT-MANAGEMENT-12`, `DOC-SRV-CONTENT-MANAGEMENT-13`, `DOC-SRV-CONTENT-MANAGEMENT-14`, `DOC-SRV-CONTENT-MANAGEMENT-15`, `DOC-SRV-CONTENT-MANAGEMENT-16`, `DOC-SRV-CONTENT-MANAGEMENT-17`، و `DOC-SRV-CONTENT-MANAGEMENT-AGENT` (این فایل).
+`DOC-SRV-CONTENT-MANAGEMENT-01`, `DOC-SRV-CONTENT-MANAGEMENT-02`, `DOC-SRV-CONTENT-MANAGEMENT-03`, `DOC-SRV-CONTENT-MANAGEMENT-04`, `DOC-SRV-CONTENT-MANAGEMENT-05`, `DOC-SRV-CONTENT-MANAGEMENT-06`, `DOC-SRV-CONTENT-MANAGEMENT-07`, `DOC-SRV-CONTENT-MANAGEMENT-08`, `DOC-SRV-CONTENT-MANAGEMENT-09`, `DOC-SRV-CONTENT-MANAGEMENT-10`, `DOC-SRV-CONTENT-MANAGEMENT-11`, `DOC-SRV-CONTENT-MANAGEMENT-12`, `DOC-SRV-CONTENT-MANAGEMENT-13`, `DOC-SRV-CONTENT-MANAGEMENT-14`, `DOC-SRV-CONTENT-MANAGEMENT-15`, `DOC-SRV-CONTENT-MANAGEMENT-16`, `DOC-SRV-CONTENT-MANAGEMENT-17`، و `DOC-SRV-CONTENT-MANAGEMENT-AGENT`.
 
 ## وابستگی‌ها
 
@@ -28,9 +29,13 @@ View(42)، Asset(44)، Validator(117)، ORM Core(105)، Repository(18)
 
 ## چک‌لیست پذیرش (خلاصه)
 
-چک‌لیست پذیرش: قرارداد ContentManagementContract ✓، مانیفست ✓، استثناهای اختصاصی ✓، تست با پوشش ✓، ارزیابی امنیتی ✓، و مستندات با DOC ID ✓.
+- [ ] قرارداد `ContentManagementContract` پیاده‌سازی شده.
+- [ ] چرخهٔ عمر register/boot/shutdown.
+- [ ] مانیفست `service.content-management` موجود.
+- [ ] پوشش تست ≥ ۹۰٪.
+- [ ] مستقل و قابل‌استخراج.
 
-## مانیفست ماشین‌خوان
+## مانیفست
 
 ```json
 {
@@ -57,4 +62,9 @@ View(42)، Asset(44)، Validator(117)، ORM Core(105)، Repository(18)
 
 ## رفتار انتظاری از ایجنت
 
-هنگام پیاده‌سازی یا ممیزی سرویس مدیریت محتوا، ایجنت باید هر ۱۷ جنبه را به‌ترتیب بررسی کند، خروجی را با شناسهٔ `DOC-SRV-CONTENT-MANAGEMENT-XX` برچسب‌گذاری کند، و چک‌لیست پذیرش را پیش از ادغام تأیید کند. این پوشه مستقل است و قابلیت استخراج به مخزن اختصاصی دارد.
+۱. پوشه را به‌ترتیب از README تا ۱۷ بخواند.
+۲. قرارداد رسمی `ContentManagementContract` را با امضای دقیق پیاده‌سازی کند.
+۳. رفتار را طبق جنبهٔ ۰۵ (نه تفسیر شخصی) پیاده کند.
+۴. خطاها را طبق جنبهٔ ۱۱ پیاده کند.
+۵. چک‌لیست جنبهٔ ۱۴ را پیش از ادغام تأیید کند.
+۶. هیچ تصمیم خارج از مستند نگیرد؛ در صورت نقص، ابتدا مستند تکمیل شود.
