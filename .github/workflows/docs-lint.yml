@@ -1,0 +1,33 @@
+name: docs-lint
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: دروازهٔ پذیرش مستندات (پیوند شکسته / CJK / DEEPEN / H2 تکراری / املای سیاهه / فایل‌های ریشه)
+        run: python tools/ci_check.py .
+      - name: گزارش کامل ممیزی (غیر شکست‌دهنده)
+        run: |
+          python tools/audit_tavaan.py . > audit_tavaan.json || true
+          python tools/audit2.py . > audit2.json || true
+          echo "گزارش‌ها به‌عنوان artifact قابل بازبینی هستند."
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: audit-reports
+          path: |
+            audit_tavaan.json
+            audit2.json
