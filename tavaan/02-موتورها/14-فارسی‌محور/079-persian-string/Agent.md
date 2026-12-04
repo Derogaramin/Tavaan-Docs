@@ -71,7 +71,6 @@ PersianFirstException (Date/Number/Payment/Sms/Post/Validation).
 ---
 
 
-<!-- A5-DEEPEN -->
 
 ---
 ## شناسایی کامل

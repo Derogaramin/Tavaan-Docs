@@ -59,7 +59,6 @@ DeploymentException (Stage/Build/Release/Rollback)؛ CicdException (Pipeline/Gat
 - [ ] بازیابی قطعی است.
 - [ ] fallback تعریف شده.
 
-<!-- A2-DEEPEN -->
 
 ## بسط عمیق: مدیریت خطا — استقرار و CI/CD
 

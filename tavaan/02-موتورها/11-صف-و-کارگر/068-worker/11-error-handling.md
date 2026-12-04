@@ -59,7 +59,6 @@ QueueException (Enqueue/Dequeue/Worker)؛ WorkerException (Start/Loop/Stop).
 - [ ] بازیابی قطعی است.
 - [ ] fallback تعریف شده.
 
-<!-- A2-DEEPEN -->
 
 ## بسط عمیق: مدیریت خطا — کارگر
 

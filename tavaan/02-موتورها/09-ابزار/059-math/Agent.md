@@ -69,7 +69,6 @@ UtilityException (String/Array/Number/Date/JSON/XML) — همگی سبک و fina
 ---
 
 
-<!-- A5-DEEPEN -->
 
 ---
 ## شناسایی کامل

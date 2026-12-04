@@ -69,7 +69,6 @@ TestException (Runner/Assertion/Mock/Fixture).
 ---
 
 
-<!-- A5-DEEPEN -->
 
 ---
 ## شناسایی کامل

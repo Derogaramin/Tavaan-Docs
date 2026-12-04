@@ -59,7 +59,6 @@ UtilityException (String/Array/Number/Date/JSON/XML) — همگی سبک و fina
 - [ ] بازیابی قطعی است.
 - [ ] fallback تعریف شده.
 
-<!-- A2-DEEPEN -->
 
 ## بسط عمیق: مدیریت خطا — آرایه
 

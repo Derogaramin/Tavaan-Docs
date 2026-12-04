@@ -59,7 +59,6 @@ ViewException (Render/Theme/Asset)؛ RouteException؛ FormException.
 - [ ] بازیابی قطعی است.
 - [ ] fallback تعریف شده.
 
-<!-- A2-DEEPEN -->
 
 ## بسط عمیق: مدیریت خطا — میان‌افزار
 

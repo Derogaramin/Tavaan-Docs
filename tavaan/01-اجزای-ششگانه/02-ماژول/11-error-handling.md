@@ -59,7 +59,6 @@ class 0102Exception extends \Engine\EngineException
 - [ ] بازیابی قطعی است.
 - [ ] fallback تعریف شده.
 
-<!-- A2-DEEPEN -->
 
 ## بسط عمیق: مدیریت خطا — 0102
 

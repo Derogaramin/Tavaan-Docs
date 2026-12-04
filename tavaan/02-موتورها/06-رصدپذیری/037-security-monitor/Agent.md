@@ -71,7 +71,6 @@ InfrastructureException (Logger/Cache/Queue) زمانی که خود زیرساخ
 ---
 
 
-<!-- A5-DEEPEN -->
 
 ---
 ## شناسایی کامل

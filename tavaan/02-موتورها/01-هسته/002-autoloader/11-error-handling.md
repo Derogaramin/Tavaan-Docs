@@ -59,7 +59,6 @@ BootstrapException (BootstrapPhase/BootstrapDependency/BootstrapEnvironment)؛ C
 - [ ] بازیابی قطعی است.
 - [ ] fallback تعریف شده.
 
-<!-- A2-DEEPEN -->
 
 ## بسط عمیق: مدیریت خطا — بارگذار خودکار
 

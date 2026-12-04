@@ -72,7 +72,6 @@ QueueException (Enqueue/Dequeue/Worker)؛ WorkerException (Start/Loop/Stop).
 ---
 
 
-<!-- A5-DEEPEN -->
 
 ---
 ## شناسایی کامل

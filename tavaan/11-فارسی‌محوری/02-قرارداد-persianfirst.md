@@ -33,7 +33,6 @@ Persian Date (۷۷)، Persian Number (۷۸)، Persian String (۷۹)، Persian Va
 
 موتورهای فارسی‌محور: گروه ۱۴-فارسی‌محور در [../02-موتورها/]
 
-<!-- A7-DEEPEN-v1 -->
 
 ## تعمیق: اصل PersianFirst و قرارداد آن
 

@@ -70,7 +70,6 @@ DatabaseException (Connection/Query/Transaction/Migration/Seeder)؛ MigrationExc
 ---
 
 
-<!-- A5-DEEPEN -->
 
 ---
 ## شناسایی کامل

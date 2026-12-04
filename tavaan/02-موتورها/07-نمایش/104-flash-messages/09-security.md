@@ -41,7 +41,6 @@ auto-escaping در قالب، CSP، Security Headers در Middleware، اعتب�
 
 
 
-<!-- A6-DEEPEN-START -->
 
 
 ## مدل تهدید STRIDE (جدول کامل و جزئی)
@@ -199,7 +198,6 @@ escape خودکار خروجی و جلوگیری از XSS.
 - آزمون منفی برای هر ردهٔ STRIDE باید وجود داشته باشد و بگذرد.
 - بررسی عدم fallback ناامن (مثلاً الگوریتم ضعیف در صورت نبودن extension).
 
-<!-- A6-DEEPEN-END -->
 ## چک‌لیست پذیرش
 
 - [ ] جدول STRIDE کامل است.

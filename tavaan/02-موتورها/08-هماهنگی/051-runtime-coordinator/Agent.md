@@ -71,7 +71,6 @@ CoordinatorException (Architecture/RoleLevel/Event/Service/Manifest/Resource/Run
 ---
 
 
-<!-- A5-DEEPEN -->
 
 ---
 ## شناسایی کامل

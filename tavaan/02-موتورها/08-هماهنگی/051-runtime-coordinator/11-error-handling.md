@@ -59,7 +59,6 @@ CoordinatorException (Architecture/RoleLevel/Event/Service/Manifest/Resource/Run
 - [ ] بازیابی قطعی است.
 - [ ] fallback تعریف شده.
 
-<!-- A2-DEEPEN -->
 
 ## بسط عمیق: مدیریت خطا — هماهنگ‌کنندهٔ Runtime
 

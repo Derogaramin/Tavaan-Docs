@@ -71,7 +71,6 @@ EventException (Publish/Subscribe/Schema/Dispatch).
 ---
 
 
-<!-- A5-DEEPEN -->
 
 ---
 ## شناسایی کامل

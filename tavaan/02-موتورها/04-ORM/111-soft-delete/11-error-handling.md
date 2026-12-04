@@ -59,7 +59,6 @@ ORMException (Hydration/IdentityMap/UnitOfWork/Relationship/LazyProxy/MetadataMa
 - [ ] بازیابی قطعی است.
 - [ ] fallback تعریف شده.
 
-<!-- A2-DEEPEN -->
 
 ## بسط عمیق: مدیریت خطا — حذف نرم
 

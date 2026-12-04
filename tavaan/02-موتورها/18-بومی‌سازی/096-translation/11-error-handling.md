@@ -59,7 +59,6 @@ LocalizationException (Locale/Translation/MissingKey).
 - [ ] بازیابی قطعی است.
 - [ ] fallback تعریف شده.
 
-<!-- A2-DEEPEN -->
 
 ## بسط عمیق: مدیریت خطا — ترجمه
 

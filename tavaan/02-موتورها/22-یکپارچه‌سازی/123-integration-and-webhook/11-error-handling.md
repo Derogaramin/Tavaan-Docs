@@ -59,7 +59,6 @@ IntegrationException (Api/Webhook/Signature/Retry/Async)؛ WebhookDuplicateExcep
 - [ ] بازیابی قطعی است.
 - [ ] fallback تعریف شده.
 
-<!-- A2-DEEPEN -->
 
 ## بسط عمیق: مدیریت خطا — یکپارچه‌سازی و Webhook
 

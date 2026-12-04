@@ -77,7 +77,6 @@ View(42)، Asset(44)، Validator(117)، ORM Core(105)، Repository(18)
 ---
 
 
-<!-- A5-DEEPEN -->
 
 ---
 ## نمای کلی

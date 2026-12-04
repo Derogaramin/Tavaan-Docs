@@ -59,7 +59,6 @@ FileException (NotFound/Permission/Write/PathTraversal)؛ NetworkException (Http
 - [ ] بازیابی قطعی است.
 - [ ] fallback تعریف شده.
 
-<!-- A2-DEEPEN -->
 
 ## بسط عمیق: مدیریت خطا — جریان
 

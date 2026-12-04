@@ -59,7 +59,6 @@ AccessException (Authentication/Authorization/CSRF/RateLimit)؛ SecurityExceptio
 - [ ] بازیابی قطعی است.
 - [ ] fallback تعریف شده.
 
-<!-- A2-DEEPEN -->
 
 ## بسط عمیق: مدیریت خطا — هش
 

@@ -59,7 +59,6 @@ CacheException (Driver/Invalidation/Serialization).
 - [ ] بازیابی قطعی است.
 - [ ] fallback تعریف شده.
 
-<!-- A2-DEEPEN -->
 
 ## بسط عمیق: مدیریت خطا — درایور کش فایل
 

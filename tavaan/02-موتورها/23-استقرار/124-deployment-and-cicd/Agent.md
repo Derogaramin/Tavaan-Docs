@@ -74,7 +74,6 @@ DeploymentException (Stage/Build/Release/Rollback)؛ CicdException (Pipeline/Gat
 ---
 
 
-<!-- A5-DEEPEN -->
 
 ---
 ## شناسایی کامل

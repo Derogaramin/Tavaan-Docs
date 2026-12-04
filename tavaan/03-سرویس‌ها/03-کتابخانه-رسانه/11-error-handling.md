@@ -59,7 +59,6 @@ class MediaLibraryServiceException extends \Service\ServiceException
 - [ ] بازیابی قطعی است.
 - [ ] fallback تعریف شده.
 
-<!-- A2-DEEPEN -->
 
 ## بسط عمیق: مدیریت خطا — سرویس کتابخانهٔ رسانه
 

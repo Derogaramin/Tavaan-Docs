@@ -69,7 +69,6 @@ ValidationRuleException (RuleContract/RuleExecution/ErrorBag)؛ ValidationExcept
 ---
 
 
-<!-- A5-DEEPEN -->
 
 ---
 ## شناسایی کامل

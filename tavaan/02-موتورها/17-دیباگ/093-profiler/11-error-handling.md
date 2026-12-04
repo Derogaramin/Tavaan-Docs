@@ -59,7 +59,6 @@ DebugException (Dump/Profile/Emit).
 - [ ] بازیابی قطعی است.
 - [ ] fallback تعریف شده.
 
-<!-- A2-DEEPEN -->
 
 ## بسط عمیق: مدیریت خطا — پروفایلر
 

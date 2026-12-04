@@ -59,7 +59,6 @@ TemplateException (Compile/Partial/Inheritance).
 - [ ] بازیابی قطعی است.
 - [ ] fallback تعریف شده.
 
-<!-- A2-DEEPEN -->
 
 ## بسط عمیق: مدیریت خطا — کامپایلر قالب
 

@@ -69,7 +69,6 @@ DomainException (Aggregate/ValueObject/BusinessRule/DomainEvent).
 ---
 
 
-<!-- A5-DEEPEN -->
 
 ---
 ## شناسایی کامل

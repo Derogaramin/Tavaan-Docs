@@ -69,7 +69,6 @@ AnalyzerException (Static/Style/Deprecation).
 ---
 
 
-<!-- A5-DEEPEN -->
 
 ---
 ## شناسایی کامل
