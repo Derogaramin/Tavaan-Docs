@@ -63,7 +63,7 @@ Persian Payment(81)، Repository(18)، ORM Core(105)، Session(31)، Audit(30)
 | `audit` | مصرف‌کننده (consumes) | قرارداد `audit` از طریق کانتینر |
 ## جدول کامل ADRهای مربوط
 
-هر ADR رفتار قطعی برای این جزء تعریف می‌کند؛ ارجاع به متن ADR در مخزن رسمی الزامی است.
+هر ADR رفتار قطعی برای این جزء تعریف می‌کند؛ ارجاع به متن ADR در مخزن رسمی‌الزامی‌است.
 
 | ADR | عنوان | ارتباط با این جزء |
 |---|---|---|
@@ -88,7 +88,7 @@ Persian Payment(81)، Repository(18)، ORM Core(105)، Session(31)، Audit(30)
 ۶. **PHP 8.4 RFC: `readonly`**: برای immutable در domain و value-object.
 ۷. **PHP 8.4 RFC: Enums**: برای status و type پایدار.
 ۸. **PHP RFC: `sodium_memzero`**: برای پاک‌سازی کلید در گروه `security`.
-۹. **STRIDE (مدل تهدید مایکروسافت)**: شش ردهٔ تهدید Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege؛ نگاشت هر تهدید به جنبهٔ ۰۹ امنیت این جزء الزامی است.
+۹. **STRIDE (مدل تهدید مایکروسافت)**: شش ردهٔ تهدید Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege؛ نگاشت هر تهدید به جنبهٔ ۰۹ امنیت این جزء الزامی‌است.
 ۱۰. **OWASP Top 10**: ریسک‌های وب؛ برای اجزای گروه `presentation` و `server`.
 ۱۱. **RFC 7231 (HTTP semantics)**: برای status code و method در گروه `server` و `presentation`.
 ۱۲. **ICU + CLDR**: برای بومی‌سازی و تقویم فارسی در گروه `localization` و `persian-first`.

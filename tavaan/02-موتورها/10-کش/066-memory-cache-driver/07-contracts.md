@@ -7,7 +7,7 @@
 
 ## قرارداد کامل PHP با متدهای جانبی
 
-بلوک زیر، قرارداد رسمی درایور کش حافظه را با متدهای چرخهٔ عمر و متدهای جانبی (سلامت، پیکربندی، تشخیص) به‌صورت یکجا نشان می‌دهد. همهٔ متدها در فضاینام `Engine` تعریف می‌شوند و از `EngineContract` پایه ارث می‌برند. جداسازی به چهار اینترفیس کوچک (ISP) امکان پیاده‌سازی انتخابی را فراهم می‌کند.
+بلوک زیر، قرارداد رسمی‌درایور کش حافظه را با متدهای چرخهٔ عمر و متدهای جانبی (سلامت، پیکربندی، تشخیص) به‌صورت یکجا نشان می‌دهد. همهٔ متدها در فضاینام `Engine` تعریف می‌شوند و از `EngineContract` پایه ارث می‌برند. جداسازی به چهار اینترفیس کوچک (ISP) امکان پیاده‌سازی انتخابی را فراهم می‌کند.
 
 ```php
 <?php
@@ -17,7 +17,7 @@ namespace Engine;
 
 /**
  * چرخهٔ عمر رسمی MemoryCacheDriver: ترتیب قطعی register → boot → عملیات → shutdown.
- * اینترفیس قرارداد برای همهٔ پیاده‌سازی‌های MemoryCacheDriver الزامی است.
+ * اینترفیس قرارداد برای همهٔ پیاده‌سازی‌های MemoryCacheDriver الزامی‌است.
  */
 interface MemoryCacheDriverLifecycleContract
 {
@@ -29,7 +29,7 @@ interface MemoryCacheDriverLifecycleContract
     /** انتقال به Registered؛ ایدیومپتنت؛ فقط یک‌بار اثرگذار. */
     public function register(): void;
 
-    /** انتقال از Registered به Booted؛ منابع دائمی آماده می‌شوند. */
+    /** انتقال از Registered به Booted؛ منابع دائمی‌آماده می‌شوند. */
     public function boot(): void;
 
     /** انتقال از Booted به Shutdown؛ منابع آزاد می‌شوند. */
@@ -117,7 +117,7 @@ interface MemoryCacheDriverDiagnosticsContract
 | متد | پیش‌شرط | پس‌شرط | استثنا | ایدیومپتنسی |
 |---|---|---|---|---|
 | `MemoryCacheDriver::register()` | state=New | state=Registered؛ قرارداد در Container بسته شود | `EngineStateException` اگر state نادرست | بله — فراخوانی مجدد no-op |
-| `MemoryCacheDriver::boot()` | state=Registered | state=Booted؛ منابع دائمی آماده | `EngineStateException`؛ `ConfigurationException` | خیر — در Booted مجدد خطا |
+| `MemoryCacheDriver::boot()` | state=Registered | state=Booted؛ منابع دائمی‌آماده | `EngineStateException`؛ `ConfigurationException` | خیر — در Booted مجدد خطا |
 | `MemoryCacheDriver::shutdown()` | state=Booted | state=Shutdown؛ منابع آزاد | `EngineStateException` اگر در Shutdown | بله — فراخوانی مجدد no-op |
 | `MemoryCacheDriver::state()` | همیشه | یکی از ثابت‌های STATE_* | — | بله |
 | `MemoryCacheDriver::isHealthy()` | state=Booted | bool پایدار در پنجرهٔ زمانی کوتاه | — | بله |
@@ -184,7 +184,7 @@ interface MemoryCacheDriverVersioningContract
 | stability | `stable` | سطح پایداری قرارداد |
 | port | `EngineContract` | رابط انتزاعی که پیاده‌سازی‌ها از آن تبعیت می‌کنند |
 
-اگر `n/a` برابر `swappable` باشد، حداقل `1` پیاده‌سازی مستقل باید موجود باشد و هر دو باید همان نسخهٔ قرارداد را ارضا کنند؛ Coordinator سرویس در زمان فعال‌سازی پیاده‌سازی پیش‌فرض را بر اساس پروفایل و ماتریس سازگاری انتخاب می‌کند. اگر `fixed` باشد، جایگزینی فقط با ADR رسمی مجاز است (مانند ErrorHandler و Container). هیچ پیاده‌سازی جایگزین نباید قرارداد جانبی را نقض کند؛ تست سازگاری قرارداد (Contract Test) برای همهٔ پیاده‌سازی‌ها الزامی است.
+اگر `n/a` برابر `swappable` باشد، حداقل `1` پیاده‌سازی مستقل باید موجود باشد و هر دو باید همان نسخهٔ قرارداد را ارضا کنند؛ Coordinator سرویس در زمان فعال‌سازی پیاده‌سازی پیش‌فرض را بر اساس پروفایل و ماتریس سازگاری انتخاب می‌کند. اگر `fixed` باشد، جایگزینی فقط با ADR رسمی‌مجاز است (مانند ErrorHandler و Container). هیچ پیاده‌سازی جایگزین نباید قرارداد جانبی را نقض کند؛ تست سازگاری قرارداد (Contract Test) برای همهٔ پیاده‌سازی‌ها الزامی‌است.
 
 ارجاع قطعی: شناسهٔ مستند `DOC-ENG-MEMORY-CACHE-DRIVER-07`. هر تغییری در این قرارداد باید با جنبهٔ ۰۳ (معماری) و جنبهٔ ۱۷ (مانیفست) هم‌خوان نگه‌داری شود.
 
@@ -193,7 +193,7 @@ interface MemoryCacheDriverVersioningContract
 
 ## هدف
 
-قرارداد رسمی و جانبی این موتور را با امضای PHP و نسخه‌بندی قطعی می‌کند.
+قرارداد رسمی‌و جانبی این موتور را با امضای PHP و نسخه‌بندی قطعی می‌کند.
 
 ## قرارداد رسمی
 
