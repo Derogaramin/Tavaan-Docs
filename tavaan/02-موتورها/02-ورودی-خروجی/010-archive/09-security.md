@@ -13,7 +13,7 @@
 |---|---|---|
 | Spoofing | جعل فراخواننده | تزریق وابستگی از طریق کانتینر |
 | Tampering | دستکاری ورودی/پیکربندی | اعتبارسنجی ورودی + امضای config |
-| Repudiation |否认 عملیات | ممیزی و لاگ ساختاریافته |
+| Repudiation |انکار عملیات | ممیزی و لاگ ساختاریافته |
 | Information Disclosure | نشت حالت داخلی | عدم افشای خارج از قرارداد |
 | Denial of Service | فراخوانی بی‌رویه | timeout + محدودیت نرخ |
 | Elevation of Privilege | دسترسی غیرمجاز | RBAC روی عملیات privileged |
