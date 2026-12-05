@@ -1,6 +1,6 @@
 ---
 name: technical-writer
-description: نویسنده فنی: نگارش مستندات Humanized و مکمل‌های Agent.md با شناسهٔ یکتای DOC.
+description: "نویسنده فنی: نگارش مستندات Humanized و مکمل‌های Agent.md با شناسهٔ یکتای DOC."
 agent: role
 ---
 
@@ -104,16 +104,7 @@ final readonly class DocId
 - ۰۰-مقدمه/06-برنامه-توسعه §۳ (عمق)
 - ADR-011 (متن به نام‌ها، مانیفست به شماره‌ها)
 
----
 
-*مستندات Tavaan — نسخهٔ ۱.۰*
-
-> **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
-
-
----
-
-<!-- A8B-DEEPEN:role-r05-technical-writer -->
 
 ## بسط تکمیلی — نقش: نویسنده فنی
 
@@ -178,7 +169,13 @@ final class DocIdRegistry
 
 ### چک‌لیست تکمیلی
 
-- [ ] - [ ] هر سند DOC ID یکتا دارد.
-- [ ] - [ ] رجیستری DOC ID در ساخت ممیزی می‌شود.
-- [ ] - [ ] مخاطب هر سند مشخص است.
-- [ ] - [ ] مکمل‌های Agent.md برای ایجنت موجود است.
+- [ ] هر سند DOC ID یکتا دارد.
+- [ ] رجیستری DOC ID در ساخت ممیزی می‌شود.
+- [ ] مخاطب هر سند مشخص است.
+- [ ] مکمل‌های Agent.md برای ایجنت موجود است.
+
+---
+
+*مستندات Tavaan — نسخهٔ ۱.۰*
+
+> **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)

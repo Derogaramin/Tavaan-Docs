@@ -1,6 +1,6 @@
 ---
 name: contract-designer
-description: طراح قرارداد: طراحی قراردادهای شش‌گانه و اینترفیس‌های پایدار میان اجزا.
+description: "طراح قرارداد: طراحی قراردادهای شش‌گانه و اینترفیس‌های پایدار میان اجزا."
 agent: role
 ---
 
@@ -111,16 +111,7 @@ interface AssetContract
 - ADR-017 (رابطهٔ سرویس‌های دامنه با ماژول‌های میزبان)
 - بخش قراردادها
 
----
 
-*مستندات Tavaan — نسخهٔ ۱.۰*
-
-> **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
-
-
----
-
-<!-- A8B-DEEPEN:role-r02-contract-designer -->
 
 ## بسط تکمیلی — نقش: طراح قرارداد
 
@@ -181,7 +172,13 @@ final readonly class ContractRevision
 
 ### چک‌لیست تکمیلی
 
-- [ ] - [ ] هر قرارداد نسخهٔ SemVer دارد.
-- [ ] - [ ] شکست امضا با MAJOR و deprecation است.
-- [ ] - [ ] مسیر مهاجرت برای شکست نوشته شده.
-- [ ] - [ ] آزمون قرارداد برای هر دو نسخه اجرا شده.
+- [ ] هر قرارداد نسخهٔ SemVer دارد.
+- [ ] شکست امضا با MAJOR و deprecation است.
+- [ ] مسیر مهاجرت برای شکست نوشته شده.
+- [ ] آزمون قرارداد برای هر دو نسخه اجرا شده.
+
+---
+
+*مستندات Tavaan — نسخهٔ ۱.۰*
+
+> **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)

@@ -1,6 +1,6 @@
 ---
 name: kit-composition
-description: گردش‌کار ترکیب ماژول، پلاگین، سرویس و تم در یک کیت آمادهٔ استقرار.
+description: "گردش‌کار ترکیب ماژول، پلاگین، سرویس و تم در یک کیت آمادهٔ استقرار."
 agent: workflow
 ---
 
@@ -115,16 +115,7 @@ final readonly class KitManifest
 - ADR-015 (پروفایل اجرایی هر جزء)
 - ADR-016 (منابع اعلامی‌هر جزء)
 
----
 
-*مستندات Tavaan — نسخهٔ ۱.۰*
-
-> **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
-
-
----
-
-<!-- A8B-DEEPEN:workflow-w06-kit -->
 
 ## بسط تکمیلی — گردش‌کار: ساخت کیت
 
@@ -183,7 +174,13 @@ final readonly class KitManifest
 
 ### چک‌لیست تکمیلی
 
-- [ ] - [ ] ماتریس ترکیب کامل است.
-- [ ] - [ ] تضاد نسخه‌ای حل شده.
-- [ ] - [ ] manifest کیت نوشته شده.
-- [ ] - [ ] آزمون دود پاس شده.
+- [ ] ماتریس ترکیب کامل است.
+- [ ] تضاد نسخه‌ای حل شده.
+- [ ] manifest کیت نوشته شده.
+- [ ] آزمون دود پاس شده.
+
+---
+
+*مستندات Tavaan — نسخهٔ ۱.۰*
+
+> **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)

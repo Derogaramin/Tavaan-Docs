@@ -1,6 +1,6 @@
 ---
 name: release-manager
-description: مدیر انتشار: مدیریت انتشار نسخه‌ها بر اساس SemVer و همسویی لایه.
+description: "مدیر انتشار: مدیریت انتشار نسخه‌ها بر اساس SemVer و همسویی لایه."
 agent: role
 ---
 
@@ -103,16 +103,7 @@ interface ReleaseManager
 - بخش ۱۲-ابزارهای-بومی (دروازهٔ CI)
 - بخش ۱۳-تست-و-کیفیت
 
----
 
-*مستندات Tavaan — نسخهٔ ۱.۰*
-
-> **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
-
-
----
-
-<!-- A8B-DEEPEN:role-r06-release-manager -->
 
 ## بسط تکمیلی — نقش: مدیر انتشار
 
@@ -172,7 +163,13 @@ final readonly class ReleasePlan
 
 ### چک‌لیست تکمیلی
 
-- [ ] - [ ] bump نسخه با نوع تغییر هم‌خوان است.
-- [ ] - [ ] MAJOR با دورهٔ deprecation همراه است.
-- [ ] - [ ] همسویی لایه تأیید شده.
-- [ ] - [ ] changelog و release notes نوشته شده.
+- [ ] bump نسخه با نوع تغییر هم‌خوان است.
+- [ ] MAJOR با دورهٔ deprecation همراه است.
+- [ ] همسویی لایه تأیید شده.
+- [ ] changelog و release notes نوشته شده.
+
+---
+
+*مستندات Tavaan — نسخهٔ ۱.۰*
+
+> **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)

@@ -1,6 +1,6 @@
 ---
 name: theme-creation
-description: گردش‌کار ساخت تم نمایشی با قالب‌ها، layout، asset و پشتیبانی RTL.
+description: "گردش‌کار ساخت تم نمایشی با قالب‌ها، layout، asset و پشتیبانی RTL."
 agent: workflow
 ---
 
@@ -115,16 +115,7 @@ interface ThemeContract
 - بخش ۰۷-امنیت (escaping)
 - ADR-013 (سطح جزئیات یکنواخت)
 
----
 
-*مستندات Tavaan — نسخهٔ ۱.۰*
-
-> **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
-
-
----
-
-<!-- A8B-DEEPEN:workflow-w05-theme -->
 
 ## بسط تکمیلی — گردش‌کار: ساخت تم
 
@@ -182,7 +173,13 @@ final readonly class ThemeManifest
 
 ### چک‌لیست تکمیلی
 
-- [ ] - [ ] ممیزی RTL انجام شده.
-- [ ] - [ ] هر قالب RTL را پشتیبانی می‌کند.
-- [ ] - [ ] دارایی‌ها در pipeline بسته‌بندی شده.
-- [ ] - [ ] بهینه‌سازی در ساخت اجرا شده.
+- [ ] ممیزی RTL انجام شده.
+- [ ] هر قالب RTL را پشتیبانی می‌کند.
+- [ ] دارایی‌ها در pipeline بسته‌بندی شده.
+- [ ] بهینه‌سازی در ساخت اجرا شده.
+
+---
+
+*مستندات Tavaan — نسخهٔ ۱.۰*
+
+> **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)

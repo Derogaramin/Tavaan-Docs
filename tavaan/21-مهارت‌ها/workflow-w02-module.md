@@ -1,6 +1,6 @@
 ---
 name: module-creation
-description: گردش‌کار ساخت ماژول کاربردی مستقل با مسیرها، مدل‌ها و migration.
+description: "گردش‌کار ساخت ماژول کاربردی مستقل با مسیرها، مدل‌ها و migration."
 agent: workflow
 ---
 
@@ -118,16 +118,7 @@ interface ModuleContract
 - ADR-009 (سرویس‌های دامنه بدون فاز اختصاصی)
 - بخش ۰۷-امنیت
 
----
 
-*مستندات Tavaan — نسخهٔ ۱.۰*
-
-> **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
-
-
----
-
-<!-- A8B-DEEPEN:workflow-w02-module -->
 
 ## بسط تکمیلی — گردش‌کار: ساخت ماژول
 
@@ -184,7 +175,13 @@ final readonly class ModuleManifest
 
 ### چک‌لیست تکمیلی
 
-- [ ] - [ ] migration idempotent است.
-- [ ] - [ ] rollback migration نوشته شده.
-- [ ] - [ ] هر مسیر کنترلر دارد.
-- [ ] - [ ] اعتبارسنج مسیر در ساخت اجرا شده.
+- [ ] migration idempotent است.
+- [ ] rollback migration نوشته شده.
+- [ ] هر مسیر کنترلر دارد.
+- [ ] اعتبارسنج مسیر در ساخت اجرا شده.
+
+---
+
+*مستندات Tavaan — نسخهٔ ۱.۰*
+
+> **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)

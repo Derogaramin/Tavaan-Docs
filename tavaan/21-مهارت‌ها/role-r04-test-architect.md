@@ -1,6 +1,6 @@
 ---
 name: test-architect
-description: معمار تست: تعریف استراتژی تست، دروازهٔ CI و پوشش حداقل هر جزء.
+description: "معمار تست: تعریف استراتژی تست، دروازهٔ CI و پوشش حداقل هر جزء."
 agent: role
 ---
 
@@ -109,16 +109,7 @@ interface TestSuite
 - بخش ۱۲-ابزارهای-بومی
 - ADR-013 (سطح جزئیات یکنواخت)
 
----
 
-*مستندات Tavaan — نسخهٔ ۱.۰*
-
-> **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
-
-
----
-
-<!-- A8B-DEEPEN:role-r04-test-architect -->
 
 ## بسط تکمیلی — نقش: معمار تست
 
@@ -174,7 +165,13 @@ final readonly class CoverageGate
 
 ### چک‌لیست تکمیلی
 
-- [ ] - [ ] دروازهٔ پوشش در CI فعال است.
-- [ ] - [ ] کاهش پوشش build را متوقف می‌کند.
-- [ ] - [ ] آزمون جهش روی آزمون‌های بحرانی اجرا شده.
-- [ ] - [ ] نرخ کشد جهش هدف‌گذاری شده.
+- [ ] دروازهٔ پوشش در CI فعال است.
+- [ ] کاهش پوشش build را متوقف می‌کند.
+- [ ] آزمون جهش روی آزمون‌های بحرانی اجرا شده.
+- [ ] نرخ کشد جهش هدف‌گذاری شده.
+
+---
+
+*مستندات Tavaan — نسخهٔ ۱.۰*
+
+> **بنیان‌گذار:** Amin Derogar (Derogaramin) · **مقصد رسمی:** [TavaanOfficial](https://github.com/TavaanOfficial)
